@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>edictduroy00fran_1_page_002.jpg</fileName>
+      <fileIdentifier>https://iiif.archive.org/image/iiif/3/edictduroy00fran_1%2Fedictduroy00fran_1_jp2.zip%2Fedictduroy00fran_1_jp2%2Fedictduroy00fran_1_0002.jp2/full/max/0/default.jpg</fileIdentifier>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="MainZone-Head" DESCRIPTION="block type MainZone-Head"/><OtherTag ID="BT2" LABEL="MarginTextZone-ManuscriptAddendum" DESCRIPTION="block type MarginTextZone-ManuscriptAddendum"/>
+    <OtherTag ID="BT3" LABEL="StampZone" DESCRIPTION="block type StampZone"/><OtherTag ID="BT4" LABEL="MainZone-P" DESCRIPTION="block type MainZone-P"/><OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="2310" HEIGHT="3841" PHYSICAL_IMG_NR="1" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2310" HEIGHT="3841">
+        <TextBlock HPOS="1146" VPOS="1860" WIDTH="428" HEIGHT="163" ID="eSc_textblock_cbd5cd35" TAGREFS="BT3">
+          <Shape><Polygon POINTS="1146 1860 1146 2023 1574 2023 1574 1860"/></Shape>
+          <TextLine ID="eSc_line_9eaca86c" TAGREFS="LT1" BASELINE="1155 1935 1567 1939" HPOS="1152" VPOS="1882" WIDTH="415" HEIGHT="68">
+            <Shape><Polygon POINTS="1560 1892 1541 1882 1172 1882 1159 1894 1155 1935 1152 1950 1564 1950 1567 1939 1564 1894 1560 1892"/></Shape>
+            <String CONTENT="THE NEWBERRY" HPOS="1152" VPOS="1882" WIDTH="415" HEIGHT="68"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5c052e5b" TAGREFS="LT1" BASELINE="1246 1988 1479 1993" HPOS="1244" VPOS="1937" WIDTH="235" HEIGHT="105">
+            <Shape><Polygon POINTS="1460 1939 1438 1939 1417 1939 1396 1939 1374 1939 1353 1937 1332 1937 1310 1937 1289 1937 1268 1937 1246 1937 1246 1988 1244 2025 1351 2016 1475 2042 1479 1993 1477 1939 1460 1939"/></Shape>
+            <String CONTENT="LIBRARY" HPOS="1244" VPOS="1937" WIDTH="235" HEIGHT="105"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="1654" VPOS="1079" WIDTH="420" HEIGHT="704" ID="eSc_textblock_7bfd3669" TAGREFS="BT2">
+          <TextLine ID="eSc_line_2e0371cb" TAGREFS="LT1" BASELINE="1731 1167 1996 1160" HPOS="1729" VPOS="1079" WIDTH="267" HEIGHT="122">
+            <Shape><Polygon POINTS="1985 1137 1964 1111 1942 1109 1921 1105 1900 1101 1893 1098 1857 1111 1829 1088 1814 1086 1793 1084 1769 1079 1746 1079 1744 1079 1729 1094 1731 1167 1731 1184 1876 1173 1919 1201 1921 1201 1923 1201 1925 1201 1996 1199 1996 1160 1991 1111 1983 1109 1985 1137"/></Shape>
+            <String CONTENT="Case" HPOS="1729" VPOS="1079" WIDTH="267" HEIGHT="122"/>
+          </TextLine>
+          <TextLine ID="eSc_line_r0020_0" BASELINE="1788 1277 1885 1277" HPOS="1788" VPOS="1201" WIDTH="97" HEIGHT="102" TAGREFS="LT1"><Shape><Polygon POINTS="1788 1201 1885 1201 1885 1303 1788 1303"/></Shape><String CONTENT="F" HPOS="1788" VPOS="1201" WIDTH="97" HEIGHT="102"/></TextLine><TextLine ID="eSc_line_r0022_0" BASELINE="1756 1392 1890 1392" HPOS="1756" VPOS="1305" WIDTH="134" HEIGHT="116" TAGREFS="LT1"><Shape><Polygon POINTS="1756 1305 1890 1305 1890 1421 1756 1421"/></Shape><String CONTENT="39" HPOS="1756" VPOS="1305" WIDTH="134" HEIGHT="116"/></TextLine><TextLine ID="eSc_line_52c1c8a2" TAGREFS="LT1" BASELINE="1686 1509 1982 1509" HPOS="1686" VPOS="1441" WIDTH="296" HEIGHT="92">
+            <Shape><Polygon POINTS="1686 1441 1982 1441 1982 1533 1686 1533"/></Shape>
+            <String CONTENT=". 326" HPOS="1686" VPOS="1441" WIDTH="296" HEIGHT="92"/>
+          </TextLine>
+          <TextLine ID="eSc_line_24f1f61a" TAGREFS="LT1" BASELINE="1654 1736 2074 1736" HPOS="1654" VPOS="1635" WIDTH="420" HEIGHT="148">
+            <Shape><Polygon POINTS="1654 1635 2074 1635 2074 1783 1654 1783"/></Shape>
+            <String CONTENT="1576 fr" HPOS="1654" VPOS="1635" WIDTH="420" HEIGHT="148"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

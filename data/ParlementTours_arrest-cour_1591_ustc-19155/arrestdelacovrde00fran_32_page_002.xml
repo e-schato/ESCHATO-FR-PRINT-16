@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>arrestdelacovrde00fran_32_page_002.jpg</fileName>
+      <fileIdentifier>https://iiif.archive.org/image/iiif/3/arrestdelacovrde00fran_32%2Farrestdelacovrde00fran_32_jp2.zip%2Farrestdelacovrde00fran_32_jp2%2Farrestdelacovrde00fran_32_0002.jp2/full/max/0/default.jpg</fileIdentifier>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    
+    <OtherTag ID="BT1" LABEL="MarginTextZone-ManuscriptAddendum" DESCRIPTION="block type MarginTextZone-ManuscriptAddendum"/><OtherTag ID="BT2" LABEL="StampZone" DESCRIPTION="block type StampZone"/><OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="2504" HEIGHT="4293" PHYSICAL_IMG_NR="1" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2504" HEIGHT="4293">
+        <TextBlock ID="eschato_bloc_r002a0" TAGREFS="BT1" HPOS="533" VPOS="538" WIDTH="263" HEIGHT="867"><TextLine ID="eSc_line_r0020_0" BASELINE="533 590 708 590" HPOS="533" VPOS="538" WIDTH="175" HEIGHT="70" TAGREFS="LT1"><Shape><Polygon POINTS="533 538 708 538 708 608 533 608"/></Shape><String CONTENT="Case" HPOS="533" VPOS="538" WIDTH="175" HEIGHT="70"/></TextLine><TextLine ID="eSc_line_r0020_1" BASELINE="533 709 728 709" HPOS="533" VPOS="634" WIDTH="195" HEIGHT="100" TAGREFS="LT1"><Shape><Polygon POINTS="533 634 728 634 728 734 533 734"/></Shape><String CONTENT="Wing" HPOS="533" VPOS="634" WIDTH="195" HEIGHT="100"/></TextLine><TextLine ID="eSc_line_r0020_2" BASELINE="533 802 733 802" HPOS="533" VPOS="744" WIDTH="200" HEIGHT="78" TAGREFS="LT1"><Shape><Polygon POINTS="533 744 733 744 733 822 533 822"/></Shape><String CONTENT="folio" HPOS="533" VPOS="744" WIDTH="200" HEIGHT="78"/></TextLine><TextLine ID="eSc_line_r0020_3" BASELINE="561 896 706 896" HPOS="561" VPOS="844" WIDTH="145" HEIGHT="70" TAGREFS="LT1"><Shape><Polygon POINTS="561 844 706 844 706 914 561 914"/></Shape><String CONTENT="oZ" HPOS="561" VPOS="844" WIDTH="145" HEIGHT="70"/></TextLine><TextLine ID="eSc_line_r0020_4" BASELINE="571 1024 721 1024" HPOS="571" VPOS="964" WIDTH="150" HEIGHT="80" TAGREFS="LT1"><Shape><Polygon POINTS="571 964 721 964 721 1044 571 1044"/></Shape><String CONTENT="144" HPOS="571" VPOS="964" WIDTH="150" HEIGHT="80"/></TextLine><TextLine ID="eSc_line_r0020_5" BASELINE="546 1133 711 1133" HPOS="546" VPOS="1067" WIDTH="165" HEIGHT="88" TAGREFS="LT1"><Shape><Polygon POINTS="546 1067 711 1067 711 1155 546 1155"/></Shape><String CONTENT=".A1" HPOS="546" VPOS="1067" WIDTH="165" HEIGHT="88"/></TextLine><TextLine ID="eSc_line_r0020_6" BASELINE="571 1270 696 1270" HPOS="571" VPOS="1212" WIDTH="125" HEIGHT="78" TAGREFS="LT1"><Shape><Polygon POINTS="571 1212 696 1212 696 1290 571 1290"/></Shape><String CONTENT="v.1" HPOS="571" VPOS="1212" WIDTH="125" HEIGHT="78"/></TextLine><TextLine ID="eSc_line_r0020_7" BASELINE="571 1380 796 1380" HPOS="571" VPOS="1305" WIDTH="225" HEIGHT="100" TAGREFS="LT1"><Shape><Polygon POINTS="571 1305 796 1305 796 1405 571 1405"/></Shape><String CONTENT="no. 18" HPOS="571" VPOS="1305" WIDTH="225" HEIGHT="100"/></TextLine></TextBlock><TextBlock ID="eschato_bloc_r002n2" TAGREFS="BT2" HPOS="644" VPOS="1605" WIDTH="65" HEIGHT="491"><TextLine ID="eSc_line_r0021_0" BASELINE="646 1972 706 1972" HPOS="646" VPOS="1608" WIDTH="60" HEIGHT="486" TAGREFS="LT1"><Shape><Polygon POINTS="646 1608 706 1608 706 2094 646 2094"/></Shape><String CONTENT="THE NEWBERRY LIBRARY." HPOS="646" VPOS="1608" WIDTH="60" HEIGHT="486"/></TextLine></TextBlock></PrintSpace>
+    </Page>
+  </Layout>
+</alto>
