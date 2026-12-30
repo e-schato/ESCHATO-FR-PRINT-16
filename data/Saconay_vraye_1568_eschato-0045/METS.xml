@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mets xmlns="http://www.loc.gov/METS/" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <fileSec>
+    <fileGrp USE="image">
+      <file ID="image1">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_014.jpg"/>
+      </file>
+      <file ID="image2">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_015.jpg"/>
+      </file>
+      <file ID="image3">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_017.jpg"/>
+      </file>
+      <file ID="image4">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_025.jpg"/>
+      </file>
+      <file ID="image5">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_051.jpg"/>
+      </file>
+      <file ID="image6">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_054.jpg"/>
+      </file>
+      <file ID="image7">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_055.jpg"/>
+      </file>
+      <file ID="image8">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_057.jpg"/>
+      </file>
+      <file ID="image9">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_058.jpg"/>
+      </file>
+      <file ID="image10">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_059.jpg"/>
+      </file>
+      <file ID="image11">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_061.jpg"/>
+      </file>
+      <file ID="image12">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_062.jpg"/>
+      </file>
+      <file ID="image13">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_063.jpg"/>
+      </file>
+      <file ID="image14">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_064.jpg"/>
+      </file>
+      <file ID="image15">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_071.jpg"/>
+      </file>
+    </fileGrp>
+    <fileGrp USE="export">
+      <file ID="export1">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_014.xml"/>
+      </file>
+      <file ID="export2">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_015.xml"/>
+      </file>
+      <file ID="export3">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_017.xml"/>
+      </file>
+      <file ID="export4">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_025.xml"/>
+      </file>
+      <file ID="export5">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_051.xml"/>
+      </file>
+      <file ID="export6">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_054.xml"/>
+      </file>
+      <file ID="export7">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_055.xml"/>
+      </file>
+      <file ID="export8">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_057.xml"/>
+      </file>
+      <file ID="export9">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_058.xml"/>
+      </file>
+      <file ID="export10">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_059.xml"/>
+      </file>
+      <file ID="export11">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_061.xml"/>
+      </file>
+      <file ID="export12">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_062.xml"/>
+      </file>
+      <file ID="export13">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_063.xml"/>
+      </file>
+      <file ID="export14">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_064.xml"/>
+      </file>
+      <file ID="export15">
+        <FLocat LOCTYPE="URL" xlink:href="delavrayeidolatr00saco_page_071.xml"/>
+      </file>
+    </fileGrp>
+  </fileSec>
+  <structMap TYPE="physical">
+    <div TYPE="document">
+      <div TYPE="page">
+        <fptr FILEID="image1"/>
+        <fptr FILEID="export1"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image2"/>
+        <fptr FILEID="export2"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image3"/>
+        <fptr FILEID="export3"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image4"/>
+        <fptr FILEID="export4"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image5"/>
+        <fptr FILEID="export5"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image6"/>
+        <fptr FILEID="export6"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image7"/>
+        <fptr FILEID="export7"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image8"/>
+        <fptr FILEID="export8"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image9"/>
+        <fptr FILEID="export9"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image10"/>
+        <fptr FILEID="export10"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image11"/>
+        <fptr FILEID="export11"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image12"/>
+        <fptr FILEID="export12"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image13"/>
+        <fptr FILEID="export13"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image14"/>
+        <fptr FILEID="export14"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image15"/>
+        <fptr FILEID="export15"/>
+      </div>
+    </div>
+  </structMap>
+</mets>
