@@ -1,0 +1,54 @@
+name: Contrôle et comptes
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  donnees:  # schémas ALTO et METS, images, lignes de base, masques, zones
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install lxml pillow shapely
+      - run: python outils/controler.py data
+  fiche:  # fiche du catalogue HTR-United
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            htr-united.yml
+            CITATION.cff
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install htruc
+      - run: htruc test htr-united.yml
+  comptes:  # tient à jour htr-united.yml, badges/ et caracteres.tsv
+    needs: donnees
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install lxml
+      - run: python outils/compter.py .
+      - name: Enregistrer si les comptes ont changé
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add htr-united.yml badges caracteres.tsv
+          git diff --cached --quiet || { git commit -m "Comptes et badges à jour [skip ci]" && git push; }

@@ -1,0 +1,746 @@
+page	livre	lignes	tranchees	corrigees	controle	zones
+actesdelaseconde00fran_page_001	EtatsGeneraux_actes-seance_1588_eschato-0013	11	2	1	personne	TitlePageZone
+actesdelaseconde00fran_page_002	EtatsGeneraux_actes-seance_1588_eschato-0013	7	4	4	personne	MarginTextZone-ManuscriptAddendum StampZone
+actesdelaseconde00fran_page_003	EtatsGeneraux_actes-seance_1588_eschato-0013	24	4	4	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+actesdelaseconde00fran_page_004	EtatsGeneraux_actes-seance_1588_eschato-0013	11	1	0	personne	MainZone-Continued NumberingZone
+actesdelaseconde00fran_page_005	EtatsGeneraux_actes-seance_1588_eschato-0013	7	1	1	personne	MainZone-PStyled
+actesdelaseconde00fran_page_006	EtatsGeneraux_actes-seance_1588_eschato-0013	16	6	4	personne	MainZone-DropCapital MainZone-Head MainZone-P
+adievfaitlaville00fdp_page_001	FDP_adieu_1589_eschato-0014	12	5	5	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+adievfaitlaville00fdp_page_003	FDP_adieu_1589_eschato-0014	17	4	4	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MainZone-PStyled QuireMarksZone
+adievfaitlaville00fdp_page_004	FDP_adieu_1589_eschato-0014	16	6	5	personne	MainZone-Lg
+adievfaitlaville00fdp_page_005	FDP_adieu_1589_eschato-0014	17	3	2	personne	MainZone-Lg QuireMarksZone
+adievfaitlaville00fdp_page_006	FDP_adieu_1589_eschato-0014	16	4	1	personne	MainZone-Lg
+adievfaitlaville00fdp_page_007	FDP_adieu_1589_eschato-0014	9	0	0	personne	MainZone-Lg MainZone-Signed
+admirableetprodi00tant_page_015	Anonyme_admirable_1589_ustc-12713	19	4	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+aduertissemensla00unse_page_003	Anonyme_advertissemens_1580_ustc-16286	14	9	4	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+aduisauroy00unse_page_008	Anonyme_aduis_1588_aduisauroy00unse	34	9	9	partiel	MainZone-Continued NumberingZone QuireMarksZone
+aduisauxfrancois00bell_page_001	Bellieure_advis-francois_1594_ustc-12504	23	6	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+advertissement00unse_page_007	Anonyme_advertissement-messeigneurs_1591_eschato-0095	20	4	4	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+advertissementdv00beno_page_003	Benoit_advertissement-moyen_1571_eschato-0134	21	10	6	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+advertissementdv00beno_page_004	Benoit_advertissement-moyen_1571_eschato-0134	25	13	7	partiel	MainZone-DropCapital MainZone-Head MainZone-PStyled MainZone-Signed MarginTextZone-ManuscriptAddendum
+advertissementdv00beno_page_005	Benoit_advertissement-moyen_1571_eschato-0134	28	7	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MainZone-PStyled MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+advertissementdv00beno_page_007	Benoit_advertissement-moyen_1571_eschato-0134	35	11	8	partiel	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+advertissementdv00beno_page_018	Benoit_advertissement-moyen_1571_eschato-0134	26	1	1	partiel	MainZone-Continued MainZone-P MainZone-PQuoted
+advertissementto00dall_page_040	Anonyme_advertissement-bons_1567_eschato-0182	20	0	0	partiel	MainZone-Dateline MainZone-DropCapital MainZone-Head MainZone-PStyled MainZone-Signed
+advisauroy00unse_page_022	Anonyme_advis_1588_eschato-0118	33	9	8	partiel	MainZone-Continued MainZone-P NumberingZone
+advisettreshvmbl00unse_page_020	Anonyme_advis-princes_1574_eschato-0261	24	4	4	partiel	GraphicZone-Decoration MainZone-Continued MainZone-P MarginTextZone-ManuscriptAddendum
+arrestdelacourde00fran_60_page_001	ParlementParis_arrest-cour_1589_eschato-0008	12	4	4	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+arrestdelacourde00fran_60_page_003	ParlementParis_arrest-cour_1589_eschato-0008	16	7	6	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+arrestdelacourde00fran_60_page_005	ParlementParis_arrest-cour_1589_eschato-0008	21	5	3	personne	MainZone-Continued NumberingZone QuireMarksZone
+arrestdelacourde00fran_60_page_006	ParlementParis_arrest-cour_1589_eschato-0008	4	2	2	personne	MainZone-Continued MainZone-Signed NumberingZone
+arrestdelacourtd00fran_0_page_001	ParlementNormandie_arrest-court_1589_eschato-0007	15	6	5	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+arrestdelacourtd00fran_0_page_004	ParlementNormandie_arrest-court_1589_eschato-0007	28	17	14	personne	MainZone-Continued
+arrestdelacourtd00fran_0_page_005	ParlementNormandie_arrest-court_1589_eschato-0007	28	2	1	personne	MainZone-Continued MainZone-P
+arrestdelacourtd00fran_0_page_006	ParlementNormandie_arrest-court_1589_eschato-0007	28	4	4	personne	MainZone-Continued
+arrestdelacourtd00fran_0_page_007	ParlementNormandie_arrest-court_1589_eschato-0007	28	8	4	personne	MainZone-Continued
+arrestdelacourtd00fran_0_page_008	ParlementNormandie_arrest-court_1589_eschato-0007	23	8	8	personne	MainZone-Continued MainZone-DropCapital MainZone-PStyled MainZone-Signed
+arrestdelacourtd00fran_page_001	ParlementParis_arrest-court_1569_eschato-0006	14	1	0	personne	StampZone TitlePageZone
+arrestdelacourtd00fran_page_002	ParlementParis_arrest-court_1569_eschato-0006	27	6	3	personne	MainZone-DropCapital MainZone-Head MainZone-P
+arrestdelacourtd00fran_page_003	ParlementParis_arrest-court_1569_eschato-0006	19	5	3	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+arrestdelacourtd00fran_page_005	ParlementParis_arrest-court_1569_eschato-0006	24	3	1	personne	MainZone-Continued MainZone-P QuireMarksZone
+arrestdelacourtd00fran_page_006	ParlementParis_arrest-court_1569_eschato-0006	23	9	6	personne	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed
+arrestdelacourtd00fran_page_007	ParlementParis_arrest-court_1569_eschato-0006	14	0	0	personne	MainZone-PStyled MainZone-Signed
+arrestdelacovrde00fran_1_page_003	ParlementParis_arrest-cour_1589_eschato-0024	12	4	3	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+arrestdelacovrde00fran_1_page_007	ParlementParis_arrest-cour_1589_eschato-0024	22	7	3	personne	MainZone-Continued NumberingZone QuireMarksZone
+arrestdelacovrde00fran_1_page_008	ParlementParis_arrest-cour_1589_eschato-0024	20	1	0	personne	MainZone-Continued MainZone-P NumberingZone
+arrestdelacovrde00fran_1_page_009	ParlementParis_arrest-cour_1589_eschato-0024	21	8	8	personne	MainZone-Continued NumberingZone
+arrestdelacovrde00fran_1_page_010	ParlementParis_arrest-cour_1589_eschato-0024	12	3	3	personne	MainZone-Continued MainZone-Signed NumberingZone
+arrestdelacovrde00fran_32_page_002	ParlementTours_arrest-cour_1591_ustc-19155	9	3	0	personne	MarginTextZone-ManuscriptAddendum StampZone
+arrestdelacovrtd00poit_page_003	GrandsJours_arrest-court_1579_eschato-0011	21	5	5	personne	MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+arrestdelacovrtd00poit_page_004	GrandsJours_arrest-court_1579_eschato-0011	20	2	1	personne	MainZone-Continued
+arrestdelacovrtd00poit_page_005	GrandsJours_arrest-court_1579_eschato-0011	21	3	3	personne	MainZone-Continued MarginTextZone-ManuscriptAddendum
+arrestdelacovrtd00poit_page_006	GrandsJours_arrest-court_1579_eschato-0011	20	4	2	personne	MainZone-Continued MainZone-P
+arrestdelacovrtd00poit_page_007	GrandsJours_arrest-court_1579_eschato-0011	21	7	4	personne	MainZone-Continued MainZone-P MarginTextZone-ManuscriptAddendum
+arrestdelacovrtd00poit_page_008	GrandsJours_arrest-court_1579_eschato-0011	21	4	3	personne	MainZone-Continued MainZone-Signed
+arrestduprivcons00fran_page_003	Roi_arrest-prive_1566_eschato-0038	18	11	7	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+arrestparleqvel00fran_page_003	HenriIII_arrest-morve_1583_eschato-0125	33	6	6	partiel	MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone StampZone
+articlesaccordez00pari_page_011	Anonyme_articles-accordez_1589_ustc-62591	20	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+articlesresp00char_page_005	CharlesIX_articles-respondus_1565_eschato-0112	22	4	3	partiel	MainZone-Continued MainZone-Head MainZone-PLabelled MainZone-PStyled QuireMarksZone
+articlesresp00char_page_010	CharlesIX_articles-respondus_1565_eschato-0112	24	3	3	partiel	MainZone-Continued MainZone-Head MainZone-PLabelled MainZone-PStyled QuireMarksZone
+articlesresp00char_page_011	CharlesIX_articles-respondus_1565_eschato-0112	25	4	4	partiel	MainZone-Head MainZone-PLabelled MainZone-PStyled QuireMarksZone
+articlesresp00char_page_012	CharlesIX_articles-respondus_1565_eschato-0112	25	3	3	partiel	MainZone-Continued MainZone-Head MainZone-PLabelled MainZone-PStyled QuireMarksZone
+articlesresp00char_page_013	CharlesIX_articles-respondus_1565_eschato-0112	25	2	2	partiel	MainZone-Continued MainZone-Head MainZone-PLabelled MainZone-PStyled QuireMarksZone
+avroymonbon00chic_page_007	Chicot_roy-mon_1588_eschato-0068	23	7	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+avroymonbon00chic_page_012	Chicot_roy-mon_1588_eschato-0068	24	11	10	partiel	MainZone-Continued NumberingZone QuireMarksZone
+bim_early-english-books-1475-1640_bref-discours-pour-donne_elizabeth-i-queen-of-en_1589_page_030	ElizabethI_bref-donner_1589_eschato-0247	35	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone
+bim_early-english-books-1475-1640_bref-discours-pour-donne_elizabeth-i-queen-of-en_1589_page_052	ElizabethI_bref-donner_1589_eschato-0247	33	0	0	partiel	MainZone-Continued MainZone-PLabelled NumberingZone QuireMarksZone
+bim_early-english-books-1475-1640_brief-discours-de-lentr_1579_page_003	Anonyme_brief-entreprise_1579_ustc-4022	33	21	18	personne	MainZone-Continued MainZone-P QuireMarksZone
+bim_early-english-books-1475-1640_brief-discours-de-lentr_1579_page_004	Anonyme_brief-entreprise_1579_ustc-4022	13	10	10	personne	MainZone-P
+bim_early-english-books-1475-1640_declaration-de-monsieur-_la-noue-francois-de_1588_page_003	LaNoue_declaration-noue_1588_eschato-0129	35	7	6	partiel	MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+bim_early-english-books-1475-1640_declaration-de-monsieur-_la-noue-francois-de_1588_page_008	LaNoue_declaration-noue_1588_eschato-0129	34	11	11	partiel	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+bim_early-english-books-1475-1640_declaration-de-monsieur-_la-noue-francois-de_1588_page_022	LaNoue_declaration-noue_1588_eschato-0129	17	6	6	partiel	MainZone-DropCapital MainZone-Head MainZone-Lg StampZone
+bonaduisetnecess00unse_page_011	Anonyme_bon_1588_ustc-10300	31	0	0	partiel	GraphicZone MainZone-Continued MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+brefdensper00cath_1_page_008	Pape_bref-pere_1591_eschato-0140	22	8	6	partiel	MainZone-DropCapital MainZone-Head MainZone-P MainZone-Signed MarginTextZone-ManuscriptAddendum
+brefdensper00cath_1_page_013	Pape_bref-pere_1591_eschato-0140	24	6	5	partiel	MainZone-Continued MainZone-Signed MarginTextZone-ManuscriptAddendum NumberingZone
+brefdensper00cath_1_page_018	Pape_bref-pere_1591_eschato-0140	22	5	5	partiel	MainZone-Continued MainZone-Head MainZone-P MainZone-Signed NumberingZone
+brefdensper00cath_1_page_019	Pape_bref-pere_1591_eschato-0140	24	4	2	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MainZone-PStyled MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+brefdensper00cath_page_018	Pape_bref-pere_1591_eschato-0107	21	11	11	partiel	MainZone-Continued NumberingZone
+briefdiscoursdel00tatt_page_035	Tatt_brief-magnifique_1585_eschato-0172	15	0	0	partiel	GraphicZone MainZone-P NumberingZone QuireMarksZone
+briefdiscourssur00pidl_page_024	PIDLG_brief-vie_1579_eschato-0064	24	13	13	partiel	MainZone-Continued NumberingZone QuireMarksZone
+briefdiscourssur00pidl_page_028	PIDLG_brief-vie_1579_eschato-0064	23	9	9	partiel	MainZone-Continued NumberingZone
+briefdiscourssur00pidl_page_029	PIDLG_brief-vie_1579_eschato-0064	24	10	10	partiel	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+briefdiscourssur00pidl_page_031	PIDLG_brief-vie_1579_eschato-0064	21	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg NumberingZone
+briefveexhortati00beau_page_005	Beaune_briefve_1588_ustc-11565	15	4	3	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+briefveexhortati00beau_page_018	Beaune_briefve_1588_ustc-11565	33	7	1	partiel	MainZone-Continued MarginTextZone-P NumberingZone
+bsb00075098_p1-8_page_002	Anonyme_complainte_1575_ustc-27910	19	15	15	personne	DigitizationArtefactZone MainZone-Head MainZone-Lg StampZone
+bsb00075098_p1-8_page_003	Anonyme_complainte_1575_ustc-27910	31	12	9	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg NumberingZone QuireMarksZone
+bsb00075098_p1-8_page_004	Anonyme_complainte_1575_ustc-27910	34	8	7	personne	MainZone-Lg NumberingZone QuireMarksZone
+bsb00075098_p1-8_page_005	Anonyme_complainte_1575_ustc-27910	34	19	11	personne	MainZone-Lg NumberingZone QuireMarksZone
+bsb00075098_p1-8_page_006	Anonyme_complainte_1575_ustc-27910	34	14	10	personne	MainZone-Lg NumberingZone QuireMarksZone
+bsb00075098_p1-8_page_007	Anonyme_complainte_1575_ustc-27910	34	13	11	personne	MainZone-Lg NumberingZone QuireMarksZone
+bsb00075098_p1-8_page_008	Anonyme_complainte_1575_ustc-27910	26	6	6	personne	MainZone-Lg MainZone-PStyled NumberingZone
+bsb10173946_p1-64_page_046	Anonyme_discours-permission_1579_ustc-4021	36	0	0	partiel	MainZone-Continued MainZone-DropCapital MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bsb10173946_p1-64_page_047	Anonyme_discours-permission_1579_ustc-4021	35	0	0	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bsb10177362_p1-24_page_016	Anonyme_declaration-causes_1585_ustc-72507	24	16	15	partiel	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+bsb10177362_p1-24_page_024	Anonyme_declaration-causes_1585_ustc-72507	23	10	10	partiel	MainZone-Continued MainZone-P MainZone-PStyled NumberingZone
+bsb10177364_p1-30_page_018	Anonyme_protestation-liguez_1585_ustc-12222	21	13	13	partiel	MainZone-Continued MainZone-P MainZone-PStyled
+bsb10177369_p1-46_page_017	Bauffremont_proposition_1585_ustc-8455	24	8	8	partiel	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+bsb10177369_p1-46_page_024	Bauffremont_proposition_1585_ustc-8455	17	7	7	partiel	MainZone-Continued MainZone-P MainZone-PStyled RunningTitleZone
+bsb10177573_p1-28_page_005	Anonyme_remonstrance-procureur_1594_ustc-12728	20	11	10	partiel	MainZone-Continued NumberingZone QuireMarksZone
+bsb10177815_p1-32_page_028	Anonyme_articles-proposez_1581_ustc-24080	17	2	2	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-PStyled MainZone-Signed NumberingZone
+bsb10177815_p1-32_page_029	Anonyme_articles-proposez_1581_ustc-24080	34	9	9	partiel	MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+bsb10177822_p1-50_page_003	Anonyme_remonstrance-francoys_1576_ustc-3976	29	7	7	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+bsb10177822_p1-50_page_005	Anonyme_remonstrance-francoys_1576_ustc-3976	34	10	9	partiel	MainZone-Continued NumberingZone QuireMarksZone
+bsb10177869_p1-24_page_009	Corailhe_discours-forme_1574_ustc-5106	21	7	7	partiel	MainZone-Lg MainZone-Signed NumberingZone QuireMarksZone
+bsb10177869_p1-24_page_011	Corailhe_discours-forme_1574_ustc-5106	21	4	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg NumberingZone QuireMarksZone
+bsb10177869_p1-24_page_013	Corailhe_discours-forme_1574_ustc-5106	10	2	2	partiel	GraphicZone-Decoration MainZone-Lg MainZone-PStyled NumberingZone
+bsb10177883_p1-32_page_001	Anonyme_extraict-gentilhomme_1574_ustc-11289	20	7	6	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+bsb10177883_p1-32_page_003	Anonyme_extraict-gentilhomme_1574_ustc-11289	18	2	2	partiel	GraphicZone-Decoration MainZone-Dateline MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+bsb10177883_p1-32_page_013	Anonyme_extraict-gentilhomme_1574_ustc-11289	22	8	8	partiel	MainZone-Continued MainZone-P QuireMarksZone
+bsb10177886_p1-28_page_003	Anonyme_continuation_1574_ustc-11285	25	5	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg NumberingZone QuireMarksZone
+bsb10177902_p1-24_page_024	Anonyme_harrangue_1571_ustc-31080	13	5	5	partiel	MainZone-Continued MainZone-Dateline MainZone-Signed
+bsb10177980_p1-52_page_012	Anonyme_saincte_1586_ustc-8467	9	0	0	partiel	MainZone-Dateline MainZone-Signed RunningTitleZone
+bsb10178032_p1-24_page_011	Anonyme_remerciment_1589_ustc-9263	29	14	14	partiel	MainZone-Continued NumberingZone QuireMarksZone
+bsb10178032_p1-24_page_017	Anonyme_remerciment_1589_ustc-9263	29	8	8	partiel	MainZone-Continued NumberingZone QuireMarksZone
+bsb10178046_p1-26_page_008	Anonyme_epistre_1575_ustc-2573	33	16	16	partiel	MainZone-Continued NumberingZone QuireMarksZone
+bsb10178046_p1-26_page_012	Anonyme_epistre_1575_ustc-2573	33	19	19	partiel	MainZone-Continued NumberingZone QuireMarksZone
+bsb10178046_p1-26_page_013	Anonyme_epistre_1575_ustc-2573	33	12	12	partiel	MainZone-Continued NumberingZone QuireMarksZone
+bsb10178181_p1-28_page_001	Anonyme_dits_1572_ustc-9375	17	6	5	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+bsb10178190_p1-38_page_022	Anonyme_brieve_1572_ustc-3808	30	0	0	partiel	MainZone-Continued MarginTextZone-P QuireMarksZone
+bsb10178194_p1-34_page_001	Muret_oraison-prononcee_1573_ustc-5147	22	7	7	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+bsb10178194_p1-34_page_015	Muret_oraison-prononcee_1573_ustc-5147	26	2	2	partiel	MainZone-Continued MainZone-Dateline MainZone-PStyled
+bsb10178197_p1-36_page_003	CoppierDeVellay_deluge_1572_ustc-5145	22	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg QuireMarksZone
+bsb10178200_p1-36_page_002	Nouvelet_ode_1572_ustc-27983	19	8	7	partiel	MainZone-Head MainZone-Lg
+bsb10178200_p1-36_page_003	Nouvelet_ode_1572_ustc-27983	22	5	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg QuireMarksZone
+bsb10178200_p1-36_page_007	Nouvelet_ode_1572_ustc-27983	23	6	6	partiel	MainZone-Head MainZone-Lg QuireMarksZone
+bsb10178200_p1-36_page_014	Nouvelet_ode_1572_ustc-27983	22	7	7	partiel	MainZone-Head MainZone-Lg MainZone-PStyled QuireMarksZone
+bsb10178200_p1-36_page_015	Nouvelet_ode_1572_ustc-27983	21	3	2	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg MainZone-Signed
+bsb10178202_p1-36_page_001	Favier_figure_1573_ustc-5144	19	8	7	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+bsb10178202_p1-36_page_009	Favier_figure_1573_ustc-5144	13	3	1	partiel	GraphicZone GraphicZone-Head MainZone-Head MainZone-P QuireMarksZone
+bsb10178202_p1-36_page_011	Favier_figure_1573_ustc-5144	12	3	1	partiel	GraphicZone GraphicZone-Head MainZone-Continued MainZone-Head MainZone-P
+bsb10178207_p1-28_page_001	Anonyme_complainte_1572_ustc-11251	13	5	5	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+bsb10178207_p1-28_page_003	Anonyme_complainte_1572_ustc-11251	28	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MarginTextZone-ManuscriptAddendum QuireMarksZone
+bsb10178207_p1-28_page_004	Anonyme_complainte_1572_ustc-11251	30	6	6	partiel	MainZone-Lg MarginTextZone-ManuscriptAddendum QuireMarksZone
+bsb10178207_p1-28_page_005	Anonyme_complainte_1572_ustc-11251	30	7	7	partiel	MainZone-Lg QuireMarksZone
+bsb10178210_p1-40_page_004	Anonyme_tumbeaux_1573_ustc-9376	15	5	5	partiel	GraphicZone-Decoration MainZone-Lg MainZone-Signed
+bsb10178210_p1-40_page_005	Anonyme_tumbeaux_1573_ustc-9376	21	10	10	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg NumberingZone QuireMarksZone
+bsb10178210_p1-40_page_006	Anonyme_tumbeaux_1573_ustc-9376	24	7	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg QuireMarksZone
+bsb10178210_p1-40_page_009	Anonyme_tumbeaux_1573_ustc-9376	23	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg NumberingZone QuireMarksZone
+bsb10178210_p1-40_page_011	Anonyme_tumbeaux_1573_ustc-9376	24	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg NumberingZone QuireMarksZone
+bsb10178216_p1-114_page_110	Anonyme_histoire-passe_1569_ustc-10781	39	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bsb10178216_p1-114_page_112	Anonyme_histoire-passe_1569_ustc-10781	20	0	0	partiel	MainZone-Continued MainZone-Dateline MainZone-Signed NumberingZone RunningTitleZone
+bsb10178229_p1-32_page_001	Anonyme_prinse_1574_ustc-1576	20	5	4	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+bsb10178229_p1-32_page_030	Anonyme_prinse_1574_ustc-1576	21	8	8	partiel	MainZone-Continued
+bsb10187686_p1-64_page_012	Anonyme_sacre_1575_ustc-48175	34	0	0	partiel	MainZone-Continued MainZone-Item MainZone-P QuireMarksZone RunningTitleZone
+bsb10314184_p1-30_page_001	Sansay_remonstrances-faites_1588_ustc-10499	20	9	7	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+bsb10314184_p1-30_page_003	Sansay_remonstrances-faites_1588_ustc-10499	24	5	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+bsb10314184_p1-30_page_008	Sansay_remonstrances-faites_1588_ustc-10499	31	8	8	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+bsb10482431_p1-16_page_015	Anonyme_testament_1579_ustc-4033	10	0	0	partiel	DigitizationArtefactZone MainZone-Lg MainZone-PStyled
+bub_gb_7r1mxZewBtYC_page_011	Sorbin_seconde-funebre_1574_eschato-0190	27	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bub_gb_7r1mxZewBtYC_page_022	Sorbin_seconde-funebre_1574_eschato-0190	27	0	0	partiel	MainZone-Continued MarginTextZone-P RunningTitleZone
+bub_gb_7r1mxZewBtYC_page_025	Sorbin_seconde-funebre_1574_eschato-0190	26	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bub_gb_8vDO19DATEgC_page_004	Roi_lettres-officiers_1590_eschato-0020	23	5	2	personne	MainZone-Continued NumberingZone
+bub_gb_8vDO19DATEgC_page_005	Roi_lettres-officiers_1590_eschato-0020	25	4	2	personne	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+bub_gb_8vDO19DATEgC_page_006	Roi_lettres-officiers_1590_eschato-0020	23	4	1	personne	MainZone-Continued NumberingZone
+bub_gb_8vDO19DATEgC_page_007	Roi_lettres-officiers_1590_eschato-0020	23	2	1	personne	MainZone-Continued MainZone-P MainZone-PStyled MainZone-Signed MarginTextZone-ManuscriptAddendum NumberingZone
+bub_gb_8vDO19DATEgC_page_008	Roi_lettres-officiers_1590_eschato-0020	21	5	2	personne	MainZone-PStyled MainZone-Signed NumberingZone StampZone
+bub_gb_AOgwn_z5UaMC_page_018	Chrysostome_sermons_1593_eschato-0219	32	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bub_gb_AOgwn_z5UaMC_page_023	Chrysostome_sermons_1593_eschato-0219	28	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bub_gb_AOgwn_z5UaMC_page_024	Chrysostome_sermons_1593_eschato-0219	32	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone RunningTitleZone
+bub_gb_AOgwn_z5UaMC_page_027	Chrysostome_sermons_1593_eschato-0219	29	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bub_gb_AOgwn_z5UaMC_page_029	Chrysostome_sermons_1593_eschato-0219	26	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bub_gb_AOgwn_z5UaMC_page_039	Chrysostome_sermons_1593_eschato-0219	28	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bub_gb_Cn2jMi1buxYC_page_001	Roi_lettres-remet_1591_eschato-0022	11	1	1	personne	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+bub_gb_Cn2jMi1buxYC_page_003	Roi_lettres-remet_1591_eschato-0022	24	3	2	personne	MainZone-DropCapital MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+bub_gb_Cn2jMi1buxYC_page_004	Roi_lettres-remet_1591_eschato-0022	21	3	1	personne	MainZone-Continued NumberingZone
+bub_gb_Cn2jMi1buxYC_page_006	Roi_lettres-remet_1591_eschato-0022	21	3	0	personne	MainZone-Continued NumberingZone
+bub_gb_Cn2jMi1buxYC_page_007	Roi_lettres-remet_1591_eschato-0022	15	3	3	personne	MainZone-Continued MainZone-PStyled MainZone-Signed MarginTextZone-ManuscriptAddendum NumberingZone
+bub_gb_D8fZp6QCZagC_page_003	Roi_ordonnances-reiglement_1591_eschato-0262	19	5	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+bub_gb_D8fZp6QCZagC_page_019	Roi_ordonnances-reiglement_1591_eschato-0262	20	4	2	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed MarginTextZone-ManuscriptAddendum NumberingZone StampZone
+bub_gb_JQcQ4TdfRWoC_page_013	Bergh_lettres-adressantes_1583_eschato-0148	44	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone
+bub_gb_JQcQ4TdfRWoC_page_024	Bergh_lettres-adressantes_1583_eschato-0148	38	0	0	partiel	MainZone-Continued MainZone-P MarginTextZone-P QuireMarksZone
+bub_gb_JQcQ4TdfRWoC_page_031	Bergh_lettres-adressantes_1583_eschato-0148	38	0	0	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone
+bub_gb_JQcQ4TdfRWoC_page_038	Bergh_lettres-adressantes_1583_eschato-0148	30	0	0	partiel	MainZone-Continued MainZone-P MarginTextZone-P QuireMarksZone
+bub_gb_KKJz9kWYpnYC_page_013	Thiard_extrait-genealogie_1594_eschato-0104	23	4	3	partiel	MainZone-Head MainZone-Item NumberingZone QuireMarksZone
+bub_gb_KKJz9kWYpnYC_page_017	Thiard_extrait-genealogie_1594_eschato-0104	26	5	1	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone
+bub_gb_KKJz9kWYpnYC_page_018	Thiard_extrait-genealogie_1594_eschato-0104	25	3	3	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone
+bub_gb_KKJz9kWYpnYC_page_020	Thiard_extrait-genealogie_1594_eschato-0104	27	2	2	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone
+bub_gb_KKJz9kWYpnYC_page_021	Thiard_extrait-genealogie_1594_eschato-0104	26	4	4	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone
+bub_gb_NWaWLd4dgIEC_page_010	Sorbin_oraison-funebre_1574_eschato-0167	24	0	0	partiel	MainZone-Continued MarginTextZone-P RunningTitleZone
+bub_gb_NWaWLd4dgIEC_page_017	Sorbin_oraison-funebre_1574_eschato-0167	30	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+bub_gb_NWaWLd4dgIEC_page_020	Sorbin_oraison-funebre_1574_eschato-0167	27	0	0	partiel	MainZone-Continued MainZone-P MarginTextZone-P RunningTitleZone
+bub_gb_NWaWLd4dgIEC_page_042	Sorbin_oraison-funebre_1574_eschato-0167	28	0	0	partiel	MainZone-Continued MarginTextZone-P RunningTitleZone
+bub_gb_RFQKhLJog3oC_page_003	Roi_edict-roi_1591_bub_gb_RFQKhLJog3oC	24	5	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+bub_gb_RFQKhLJog3oC_page_012	Roi_edict-roi_1591_bub_gb_RFQKhLJog3oC	32	6	6	partiel	MainZone-DropCapital MainZone-Head MainZone-P NumberingZone
+bub_gb_VcOT-OHsB7oC_page_025	Roi_edict-pris_1571_eschato-0142	15	0	0	partiel	GraphicZone MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+bub_gb_VcOT-OHsB7oC_page_028	Roi_edict-pris_1571_eschato-0142	9	0	0	partiel	GraphicZone MainZone-P QuireMarksZone
+bub_gb_VcOT-OHsB7oC_page_030	Roi_edict-pris_1571_eschato-0142	7	0	0	partiel	GraphicZone MainZone-P QuireMarksZone
+bub_gb_VcOT-OHsB7oC_page_035	Roi_edict-pris_1571_eschato-0142	6	0	0	partiel	GraphicZone MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+bub_gb_VcOT-OHsB7oC_page_061	Roi_edict-pris_1571_eschato-0142	10	0	0	partiel	GraphicZone MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+bub_gb_aVejEOlwUWwC_page_003	Roi_declaration-reuocation_1591_eschato-0021	20	3	2	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+bub_gb_aVejEOlwUWwC_page_004	Roi_declaration-reuocation_1591_eschato-0021	22	3	2	personne	MainZone-Continued NumberingZone
+bub_gb_aVejEOlwUWwC_page_005	Roi_declaration-reuocation_1591_eschato-0021	24	3	0	personne	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+bub_gb_aVejEOlwUWwC_page_006	Roi_declaration-reuocation_1591_eschato-0021	22	3	3	personne	MainZone-Continued NumberingZone
+bub_gb_aVejEOlwUWwC_page_007	Roi_declaration-reuocation_1591_eschato-0021	13	3	1	personne	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone
+bub_gb_aVejEOlwUWwC_page_008	Roi_declaration-reuocation_1591_eschato-0021	11	2	2	personne	MainZone-P MainZone-PStyled MainZone-Signed NumberingZone
+bub_gb_cLbgVQhLOvoC_page_008	Pithou_lettres-francois_1594_eschato-0105	29	4	4	partiel	MainZone-Item MainZone-P NumberingZone QuireMarksZone
+bub_gb_cLbgVQhLOvoC_page_019	Pithou_lettres-francois_1594_eschato-0105	21	3	3	partiel	MainZone-Continued MainZone-P MainZone-PQuoted NumberingZone
+bub_gb_cLbgVQhLOvoC_page_020	Pithou_lettres-francois_1594_eschato-0105	25	4	4	partiel	MainZone-P MainZone-PQuoted NumberingZone
+bub_gb_cLbgVQhLOvoC_page_021	Pithou_lettres-francois_1594_eschato-0105	25	2	1	partiel	MainZone-P MainZone-PQuoted MainZone-PStyled NumberingZone
+bub_gb_cLbgVQhLOvoC_page_024	Pithou_lettres-francois_1594_eschato-0105	27	4	4	partiel	GraphicZone-Decoration MainZone-Continued MainZone-P MainZone-PQuoted MainZone-PStyled NumberingZone
+bub_gb_gWVBG9OJn8gC_page_001	Roi_declaration-remise_1590_eschato-0114	22	10	8	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+bub_gb_gWVBG9OJn8gC_page_003	Roi_declaration-remise_1590_eschato-0114	23	8	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone StampZone
+bub_gb_gWVBG9OJn8gC_page_009	Roi_declaration-remise_1590_eschato-0114	24	9	8	partiel	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+bub_gb_gWVBG9OJn8gC_page_034	Roi_declaration-remise_1590_eschato-0114	23	3	2	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed MarginTextZone-ManuscriptAddendum NumberingZone
+bub_gb_gWVBG9OJn8gC_page_035	Roi_declaration-remise_1590_eschato-0114	18	5	4	partiel	MainZone-Continued MainZone-P MainZone-PStyled MainZone-Signed NumberingZone
+bub_gb_h67Ad2fYzAAC_page_006	Roi_edict-reunion_1585_bub_gb_h67Ad2fYzAAC	24	0	0	partiel	MainZone-Continued MainZone-PLabelled NumberingZone QuireMarksZone
+bub_gb_oWUBjWOo1WcC_page_010	Anonyme_premier_1593_ustc-8695	10	0	0	partiel	GraphicZone-Decoration MainZone-Continued MainZone-PStyled NumberingZone RunningTitleZone StampZone
+bub_gb_vz6nZsxduC0C_page_001	Roi_declaration-confirmatiue_1591_eschato-0263	19	7	5	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+commissionexpedi00fran_page_009	CharlesIX_commission-expediee_1563_eschato-0033	28	8	8	partiel	MainZone-Continued MainZone-P QuireMarksZone
+commissionexpedi00fran_page_012	CharlesIX_commission-expediee_1563_eschato-0033	27	20	20	partiel	MainZone-Continued MainZone-P
+commissionexpedi00fran_page_014	CharlesIX_commission-expediee_1563_eschato-0033	16	1	1	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed
+complaincteetque00riga_page_001	Anonyme_complaincte_1568_eschato-0010	18	5	5	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+complaincteetque00riga_page_003	Anonyme_complaincte_1568_eschato-0010	19	8	7	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MarginTextZone-ManuscriptAddendum QuireMarksZone
+complaincteetque00riga_page_004	Anonyme_complaincte_1568_eschato-0010	19	6	6	personne	MainZone-Head MainZone-Lg QuireMarksZone
+complaincteetque00riga_page_005	Anonyme_complaincte_1568_eschato-0010	19	4	4	personne	MainZone-Head MainZone-Lg QuireMarksZone
+complaincteetque00riga_page_006	Anonyme_complaincte_1568_eschato-0010	19	0	0	personne	MainZone-Head MainZone-Lg QuireMarksZone
+complaincteetque00riga_page_007	Anonyme_complaincte_1568_eschato-0010	14	2	2	personne	MainZone-Head MainZone-Lg MainZone-P MainZone-PQuoted MainZone-PStyled
+considerationsvr00lero_0_page_003	Leroy_consideration_1570_eschato-0259	24	6	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+considerationsvr00lero_0_page_030	Leroy_consideration_1570_eschato-0259	22	4	4	partiel	MainZone-Continued MainZone-Dateline MainZone-PStyled MainZone-Signed
+copiedelantiespa00arna_page_003	Arnauld_copie-lanti_1590_eschato-0132	24	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+coppiedeslettres00sixt_page_001	SixteV_coppie-envoyees_1588_ustc-8991	20	5	5	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+coppiedeslettres00sixt_page_002	SixteV_coppie-envoyees_1588_ustc-8991	4	3	2	personne	DigitizationArtefactZone
+coppiedeslettres00sixt_page_005	SixteV_coppie-envoyees_1588_ustc-8991	20	2	2	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+coppiedeslettres00sixt_page_006	SixteV_coppie-envoyees_1588_ustc-8991	24	8	7	personne	MainZone-Continued NumberingZone
+coppiedeslettres00sixt_page_007	SixteV_coppie-envoyees_1588_ustc-8991	7	3	3	personne	MainZone-P MainZone-PStyled NumberingZone
+coppiedeslettres00sixt_page_008	SixteV_coppie-envoyees_1588_ustc-8991	21	4	1	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone
+coppiedeslettres00sixt_page_009	SixteV_coppie-envoyees_1588_ustc-8991	24	5	3	personne	MainZone-Continued NumberingZone
+coppiedeslettres00sixt_page_010	SixteV_coppie-envoyees_1588_ustc-8991	12	2	1	personne	MainZone-Continued MainZone-P MainZone-PStyled NumberingZone
+coppiedune00vata_page_007	Vatablus_coppie-ancienne_1589_eschato-0078	23	7	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+coppiedvne00auma_page_019	Aumale_coppie-amale_1565_eschato-0035	7	2	1	partiel	MainZone-Continued MainZone-Dateline MainZone-PStyled MarginTextZone-ManuscriptAddendum
+coppiedvne00henr_page_013	HenriIV_coppie-escripte_1589_eschato-0079	21	6	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+coppiedvne00unse_page_003	Nevers_coppie-escripte_1589_eschato-0080	24	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MainZone-PQuoted NumberingZone QuireMarksZone
+declaratio00fran_page_003	CharlesIX_declaration-interpretation_1563_eschato-0135	20	5	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+declaratio00fran_page_007	CharlesIX_declaration-interpretation_1563_eschato-0135	22	8	8	partiel	MainZone-Continued MainZone-P MainZone-PStyled
+declaratio00fran_page_013	CharlesIX_declaration-interpretation_1563_eschato-0135	23	9	9	partiel	MainZone-Continued MainZone-P QuireMarksZone
+declaratio00fran_page_022	CharlesIX_declaration-interpretation_1563_eschato-0135	9	5	5	partiel	MainZone-PStyled MainZone-Signed
+declarationdel00john_page_019	John_declaration-intention_1578_eschato-0062	19	1	1	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed NumberingZone
+declarationdelav00henr_page_003	HenriIII_declaration-volonte_1588_eschato-0069	22	7	6	partiel	MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+declarationdemes00joui_page_001	Anonyme_declaration-habitans_1589_eschato-0015	11	2	2	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+declarationdemes00joui_page_003	Anonyme_declaration-habitans_1589_eschato-0015	30	9	5	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone
+declarationdemes00joui_page_004	Anonyme_declaration-habitans_1589_eschato-0015	30	5	2	personne	MainZone-Continued NumberingZone
+declarationdemes00joui_page_005	Anonyme_declaration-habitans_1589_eschato-0015	31	10	7	personne	MainZone-Continued NumberingZone QuireMarksZone
+declarationdemes00joui_page_006	Anonyme_declaration-habitans_1589_eschato-0015	31	10	5	personne	MainZone-Continued NumberingZone
+declarationdemes00joui_page_007	Anonyme_declaration-habitans_1589_eschato-0015	30	7	4	personne	MainZone-Continued NumberingZone
+declarationdemes00joui_page_008	Anonyme_declaration-habitans_1589_eschato-0015	29	11	10	personne	MainZone-Continued MainZone-PStyled NumberingZone
+declarationdesca00mont_page_007	Anonyme_declaration-causes_1574_eschato-0056	29	6	6	partiel	MainZone-Continued MainZone-P QuireMarksZone
+declarationduroy00fran_1_page_001	CharlesIX_declaration-deffend_1563_ustc-3853	13	2	1	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+declarationduroy00fran_1_page_003	CharlesIX_declaration-deffend_1563_ustc-3853	18	8	5	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+declarationduroy00fran_1_page_004	CharlesIX_declaration-deffend_1563_ustc-3853	21	1	1	personne	MainZone-Continued
+declarationduroy00fran_1_page_005	CharlesIX_declaration-deffend_1563_ustc-3853	22	8	4	personne	MainZone-Continued QuireMarksZone
+declarationduroy00fran_1_page_006	CharlesIX_declaration-deffend_1563_ustc-3853	8	3	1	personne	MainZone-Continued MainZone-Dateline MainZone-Signed
+declarationduroy00fran_5_page_015	HenriIII_declaration-mois_1585_eschato-0268	26	3	3	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed NumberingZone QuireMarksZone
+declarationdvcle00fran_page_017	EtatsGeneraux_declaration-clerge_1579_eschato-0269	31	7	7	partiel	MainZone-Continued NumberingZone
+declarationdvro00henr_page_001	HenriIII_declaration-veut_1589_ustc-10933	17	5	3	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+declarationdvro00henr_page_003	HenriIII_declaration-veut_1589_ustc-10933	18	2	2	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+declarationdvro00henr_page_004	HenriIII_declaration-veut_1589_ustc-10933	21	2	0	personne	MainZone-Continued NumberingZone
+declarationdvro00henr_page_005	HenriIII_declaration-veut_1589_ustc-10933	22	5	3	personne	MainZone-Continued NumberingZone QuireMarksZone
+declarationdvro00henr_page_006	HenriIII_declaration-veut_1589_ustc-10933	21	4	4	personne	MainZone-Continued NumberingZone
+declarationdvro00henr_page_007	HenriIII_declaration-veut_1589_ustc-10933	21	3	1	personne	MainZone-Continued NumberingZone
+declarationdvro00henr_page_008	HenriIII_declaration-veut_1589_ustc-10933	22	5	0	personne	MainZone-Continued NumberingZone QuireMarksZone
+declarationdvro00henr_page_009	HenriIII_declaration-veut_1589_ustc-10933	22	5	5	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+declarationdvro00henr_page_010	HenriIII_declaration-veut_1589_ustc-10933	20	3	2	personne	MainZone-Continued MainZone-P MainZone-Signed NumberingZone
+declarationdvro00henr_page_011	HenriIII_declaration-veut_1589_ustc-10933	3	1	1	personne	MainZone-PStyled NumberingZone
+declarationdvro00henr_page_012	HenriIII_declaration-veut_1589_ustc-10933	18	6	4	personne	MainZone-DropCapital MainZone-Head MainZone-P MainZone-Signed
+declarationparla00bine_page_015	Anonyme_declaration-henry_1589_eschato-0131	13	9	8	partiel	MainZone-Head MainZone-Lg MainZone-PStyled NumberingZone QuireMarksZone
+declarationparla00bine_page_016	Anonyme_declaration-henry_1589_eschato-0131	27	14	12	partiel	MainZone-DropCapital MainZone-Head MainZone-Lg NumberingZone
+declarationparla00bine_page_017	Anonyme_declaration-henry_1589_eschato-0131	29	8	7	partiel	MainZone-Head MainZone-Lg NumberingZone
+declarationparla00bine_page_018	Anonyme_declaration-henry_1589_eschato-0131	14	6	5	partiel	MainZone-Head MainZone-Lg MainZone-PStyled NumberingZone
+dedovzemanieresd00cypr_page_014	Cyprian_douze_1573_eschato-0188	38	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone RunningTitleZone
+deffaictedetrovp00nive_page_014	Anonyme_deffaicte_1589_eschato-0110	18	4	3	partiel	MainZone-DropCapital MainZone-Head MainZone-P MainZone-Signed
+delamnestie00lois_page_007	Loisel_amnestie_1584_eschato-0139	29	8	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+delamnestie00lois_page_027	Loisel_amnestie_1584_eschato-0139	27	6	6	partiel	MainZone-Continued MainZone-P MainZone-PQuoted MarginTextZone-ManuscriptAddendum NumberingZone
+delavrayeidolatr00saco_page_014	Saconay_vraye_1568_eschato-0045	40	16	16	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_015	Saconay_vraye_1568_eschato-0045	35	24	22	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_017	Saconay_vraye_1568_eschato-0045	42	11	10	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_025	Saconay_vraye_1568_eschato-0045	42	10	9	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_051	Saconay_vraye_1568_eschato-0045	44	10	10	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_054	Saconay_vraye_1568_eschato-0045	36	9	9	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_055	Saconay_vraye_1568_eschato-0045	35	10	9	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_057	Saconay_vraye_1568_eschato-0045	44	15	10	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_058	Saconay_vraye_1568_eschato-0045	36	14	13	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_059	Saconay_vraye_1568_eschato-0045	45	14	14	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_061	Saconay_vraye_1568_eschato-0045	37	12	12	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_062	Saconay_vraye_1568_eschato-0045	41	14	13	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_063	Saconay_vraye_1568_eschato-0045	40	17	17	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_064	Saconay_vraye_1568_eschato-0045	41	17	16	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+delavrayeidolatr00saco_page_071	Saconay_vraye_1568_eschato-0045	51	10	8	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+discoursdecequis00guyo_page_010	Anonyme_discours-passe_1592_eschato-0119	30	9	9	partiel	MainZone-Continued MainZone-P NumberingZone
+discoursdecequis00guyo_page_012	Anonyme_discours-passe_1592_eschato-0119	30	10	10	partiel	MainZone-Continued MainZone-P NumberingZone
+discoursdecequis00guyo_page_014	Anonyme_discours-passe_1592_eschato-0119	28	3	3	partiel	MainZone-Continued MainZone-Head MainZone-Item NumberingZone
+discoursdecequis00guyo_page_015	Anonyme_discours-passe_1592_eschato-0119	28	6	6	partiel	MainZone-Head MainZone-Item NumberingZone
+discoursdecequis00guyo_page_016	Anonyme_discours-passe_1592_eschato-0119	22	3	3	partiel	MainZone-Item MainZone-P NumberingZone
+discoursdelabata00guis_page_007	Anonyme_epitaphes_1569_eschato-0120	29	9	8	partiel	GraphicZone-Decoration MainZone-Head MainZone-P QuireMarksZone StampZone
+discoursdelabata00guis_page_009	Anonyme_epitaphes_1569_eschato-0120	26	8	6	partiel	GraphicZone-Decoration MainZone-Continued MainZone-Head MainZone-Lg MainZone-Signed MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+discoursdelabata00guis_page_024	Anonyme_epitaphes_1569_eschato-0120	23	5	4	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg NumberingZone RunningTitleZone
+discoursdelabata00guis_page_026	Anonyme_epitaphes_1569_eschato-0120	22	3	3	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg NumberingZone
+discoursdelabata00guis_page_028	Anonyme_epitaphes_1569_eschato-0120	23	3	3	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg NumberingZone RunningTitleZone
+discovrsavvrayde00tant_page_007	Anonyme_discours-defaicte_1589_ustc-12813	22	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+discovrsdece00unse_page_009	Anonyme_discours-passe_1589_eschato-0081	22	10	10	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+discovrsdedevxbe00nive_page_016	Anonyme_discours-belles_1589_ustc-11690	19	5	4	partiel	MainZone-DropCapital MainZone-Head MainZone-PStyled MainZone-Signed
+discovrsdelafuyt00greg_page_016	Anonyme_discours-fuyte_1589_ustc-8082	24	7	7	partiel	MainZone-Continued NumberingZone QuireMarksZone
+discovrsdelordre00pari_page_011	Anonyme_discours-ordre_1588_eschato-0070	18	7	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+discovrsdesprepa00unse_page_007	Anonyme_discours-preparations_1589_eschato-0082	23	6	6	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+discovrsdesprepa00unse_page_018	Anonyme_discours-preparations_1589_eschato-0082	23	13	13	partiel	MainZone-Continued NumberingZone QuireMarksZone
+discovrsfaitlaro00unse_page_007	Anonyme_discours-royne_1586_eschato-0103	27	3	2	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+discovrssurlesca00lhui_page_001	Anonyme_discours-causes_1572_eschato-0128	22	12	6	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+discovrssurlesca00lhui_page_025	Anonyme_discours-causes_1572_eschato-0128	24	9	9	partiel	MainZone-Continued QuireMarksZone
+discovrssurlesca00lhui_page_028	Anonyme_discours-causes_1572_eschato-0128	23	9	9	partiel	MainZone-Continued MainZone-P
+discovrssvrlesoc00roig_page_005	IT_discours-occurrences_1572_eschato-0130	22	5	5	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+discovrssvrlesoc00roig_page_006	IT_discours-occurrences_1572_eschato-0130	26	13	9	partiel	MainZone-Head MainZone-Lg MainZone-P MainZone-Signed MarginTextZone-ManuscriptAddendum
+discovrssvrlesoc00roig_page_007	IT_discours-occurrences_1572_eschato-0130	29	8	7	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+discovrssvrlesoc00roig_page_017	IT_discours-occurrences_1572_eschato-0130	33	11	10	partiel	MainZone-Lg MarginTextZone-ManuscriptAddendum QuireMarksZone
+discovrssvrlesoc00roig_page_020	IT_discours-occurrences_1572_eschato-0130	32	12	12	partiel	GraphicZone-Decoration MainZone-Head MainZone-PStyled
+discovrsveritabl00joye_page_032	Joyeuse_discours-veritable_1592_ustc-11178	10	1	1	partiel	MainZone-Lg MainZone-PStyled MainZone-Signed
+discovrsveritabl00more_page_017	Anonyme_discours-plaintes_1589_eschato-0264	28	9	7	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MarginTextZone-ManuscriptAddendum NumberingZone
+discovrsveritabl00more_page_019	Anonyme_discours-plaintes_1589_eschato-0264	34	8	7	partiel	MainZone-Head MainZone-Lg NumberingZone QuireMarksZone
+discovrsveritabl00more_page_021	Anonyme_discours-plaintes_1589_eschato-0264	33	6	5	partiel	MainZone-Head MainZone-Lg NumberingZone
+dvlledesostre00cath_page_012	Pape_bulle_1589_ustc-12827	29	13	13	partiel	MainZone-Continued NumberingZone QuireMarksZone
+dvlledesostre00cath_page_016	Pape_bulle_1589_ustc-12827	29	26	26	partiel	MainZone-Continued NumberingZone QuireMarksZone
+dvlledesostre00cath_page_017	Pape_bulle_1589_ustc-12827	29	15	15	partiel	MainZone-Continued NumberingZone QuireMarksZone
+edictduroy00fran_0_page_003	Roi_edict-leuee_1569_eschato-0049	20	8	8	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-P QuireMarksZone
+edictduroy00fran_0_page_012	Roi_edict-leuee_1569_eschato-0049	27	10	10	partiel	MainZone-Head MainZone-P MainZone-PStyled MainZone-Signed
+edictduroy00fran_0_page_013	Roi_edict-leuee_1569_eschato-0049	23	7	7	partiel	MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+edictduroy00fran_1_page_002	Roi_edict-usures_1576_eschato-0005	7	5	5	personne	MarginTextZone-ManuscriptAddendum StampZone
+edictduroy00fran_1_page_003	Roi_edict-usures_1576_eschato-0005	19	5	4	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+edictduroy00fran_1_page_004	Roi_edict-usures_1576_eschato-0005	22	0	0	personne	MainZone-Continued MainZone-P QuireMarksZone
+edictduroy00fran_1_page_005	Roi_edict-usures_1576_eschato-0005	22	5	2	personne	MainZone-Continued MainZone-P QuireMarksZone
+edictduroy00fran_1_page_006	Roi_edict-usures_1576_eschato-0005	20	5	0	personne	MainZone-Continued MainZone-P MainZone-Signed QuireMarksZone
+edictduroy00fran_1_page_007	Roi_edict-usures_1576_eschato-0005	6	1	1	personne	MainZone-PStyled MainZone-Signed
+edictduroysurlap00fran_0_page_003	CharlesIX_edict-pacification_1568_eschato-0046	19	6	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+edictduroysurlap00fran_0_page_009	CharlesIX_edict-pacification_1568_eschato-0046	21	10	8	partiel	MainZone-Continued MainZone-P QuireMarksZone
+edictduroysvrlef00fran_page_006	ParlementParis_edict-usures_1577_edictduroysvrlef00fran	24	2	2	partiel	MainZone-Continued MainZone-PStyled MainZone-Signed NumberingZone
+edictdvroy00fran_page_013	Roi_edict-restablissement_1591_eschato-0096	18	1	1	partiel	MainZone-Continued MainZone-Dateline MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone
+edictdvroynostre00fran_page_001	Roi_edict-nostre_1570_eschato-0050	25	6	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone StampZone
+edictdvroynostre00fran_page_008	Roi_edict-nostre_1570_eschato-0050	29	8	8	partiel	MainZone-Continued NumberingZone
+edictdvroypovrla00fran_page_026	Roi_edict-fourniture_1582_eschato-0122	33	8	7	partiel	MainZone-DropCapital MainZone-Head MainZone-P NumberingZone RunningTitleZone
+edictdvroypovrla00fran_page_028	Roi_edict-fourniture_1582_eschato-0122	35	10	10	partiel	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+edictdvroysvrlap00fran_1_page_010	Roi_edict-pacification_1573_eschato-0138	23	10	9	partiel	MainZone-Continued MainZone-Head MainZone-P QuireMarksZone RunningTitleZone
+edictdvroysvrlap00fran_1_page_030	Roi_edict-pacification_1573_eschato-0138	21	7	7	partiel	MainZone-Head MainZone-PStyled
+edictdvroysvrlap00fran_page_008	Roi_edict-pacification_1576_edictdvroysvrlap00fran	30	3	3	partiel	MainZone-Continued MainZone-PLabelled NumberingZone QuireMarksZone RunningTitleZone
+edictdvroysvrlap00fran_page_010	Roi_edict-pacification_1576_edictdvroysvrlap00fran	30	4	4	partiel	MainZone-Continued MainZone-PLabelled NumberingZone QuireMarksZone RunningTitleZone
+edictdvroysvrlap00fran_page_011	Roi_edict-pacification_1576_edictdvroysvrlap00fran	30	4	3	partiel	MainZone-Continued MainZone-PLabelled NumberingZone QuireMarksZone RunningTitleZone
+edictdvroysvrlap00fran_page_028	Roi_edict-pacification_1576_edictdvroysvrlap00fran	30	4	4	partiel	MainZone-Continued MainZone-PLabelled NumberingZone QuireMarksZone RunningTitleZone
+edictdvroysvrlap00fran_page_050	Roi_edict-pacification_1576_edictdvroysvrlap00fran	30	4	4	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-PStyled MainZone-Signed NumberingZone QuireMarksZone RunningTitleZone
+edictdvroysvrlar00fran_page_006	Roi_edict-reunion_1585_eschato-0102	24	3	3	partiel	MainZone-Continued MainZone-PLabelled NumberingZone QuireMarksZone
+edictdvroysvrlar00fran_page_014	Roi_edict-reunion_1585_eschato-0102	21	2	2	partiel	MainZone-Continued MainZone-Dateline MainZone-P NumberingZone QuireMarksZone
+edictdvroysvrlar00fran_page_015	Roi_edict-reunion_1585_eschato-0102	17	4	4	partiel	MainZone-Continued MainZone-P MainZone-PStyled MainZone-Signed NumberingZone
+edictdvroysvrlar00fran_page_016	Roi_edict-reunion_1585_eschato-0102	14	5	4	partiel	MainZone-PStyled MainZone-Signed NumberingZone
+edictdvroysvrlvn00fran_page_025	Roi_edict-union_1588_eschato-0072	11	3	3	partiel	GraphicZone-Decoration MainZone-PStyled MainZone-Signed NumberingZone
+edictetdeclarati00fran_page_015	CharlesIX_edict-charles_1563_eschato-0034	15	2	2	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed
+edictetdeclarati00fran_page_016	CharlesIX_edict-charles_1563_eschato-0034	20	3	0	partiel	GraphicZone MainZone-P MainZone-PStyled MainZone-Signed MarginTextZone-ManuscriptAddendum
+edictetdeclarati00sain_page_014	Ligue_edict-reunir_1589_ustc-9260	22	7	7	partiel	MainZone-Continued MainZone-P NumberingZone
+establissemetduc00sain_page_001	Ligue_establissement_1589_eschato-0016	10	3	2	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+establissemetduc00sain_page_003	Ligue_establissement_1589_eschato-0016	17	3	3	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+establissemetduc00sain_page_004	Ligue_establissement_1589_eschato-0016	13	10	10	personne	MainZone-Continued MainZone-Signed NumberingZone
+establissemetduc00sain_page_005	Ligue_establissement_1589_eschato-0016	15	3	3	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+establissemetduc00sain_page_006	Ligue_establissement_1589_eschato-0016	19	5	2	personne	MainZone-Continued NumberingZone QuireMarksZone
+establissemetduc00sain_page_007	Ligue_establissement_1589_eschato-0016	16	5	1	personne	MainZone-Continued MainZone-Dateline MainZone-Signed NumberingZone
+establissemetduc00sain_page_008	Ligue_establissement_1589_eschato-0016	12	2	0	personne	MainZone-PStyled MainZone-Signed NumberingZone
+exhortationauxvr00unse_page_005	Anonyme_exhortation-vrays_1588_eschato-0073	31	5	5	partiel	MainZone-Continued NumberingZone QuireMarksZone StampZone
+exhortationcatho00unse_page_014	Anonyme_exhortation-catholique_1589_eschato-0083	26	8	8	partiel	MainZone-Continued NumberingZone QuireMarksZone
+exhortationcatho00unse_page_016	Anonyme_exhortation-catholique_1589_eschato-0083	26	11	11	partiel	MainZone-Continued NumberingZone QuireMarksZone
+exhortationfaict00matt_page_007	Matthias_exhortation-archiduc_1579_eschato-0066	34	19	18	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+exhortationfaict00matt_page_013	Matthias_exhortation-archiduc_1579_eschato-0066	33	1	1	partiel	MainZone-Continued MainZone-P MainZone-PQuoted NumberingZone QuireMarksZone
+exhortationfaict00matt_page_016	Matthias_exhortation-archiduc_1579_eschato-0066	32	7	7	partiel	MainZone-Head MainZone-Item MainZone-P NumberingZone QuireMarksZone
+exhortationfaict00matt_page_019	Matthias_exhortation-archiduc_1579_eschato-0066	34	8	8	partiel	MainZone-Continued MainZone-Head MainZone-P NumberingZone QuireMarksZone
+exhortationlapai00unse_page_009	Anonyme_exhortation-paix_1568_eschato-0047	29	11	11	partiel	MainZone-Continued QuireMarksZone
+extraictdedeuxle00roge_page_009	Anonyme_extraict-uns_1589_eschato-0084	17	8	5	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+extraictdedeuxle00roge_page_011	Anonyme_extraict-uns_1589_eschato-0084	22	6	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+extraictdesregis00pari_page_001	Paris_extraict-registres_1589_ustc-12916	24	6	6	partiel	TitlePageZone
+extraictdesregis00pari_page_010	Paris_extraict-registres_1589_ustc-12916	23	8	8	partiel	MainZone-DropCapital MainZone-Head MainZone-P
+extraictdesregis00pari_page_012	Paris_extraict-registres_1589_ustc-12916	22	6	6	partiel	MainZone-Continued MainZone-Signed NumberingZone
+extraictdv00unse_page_007	Anonyme_extraict-escritte_1574_eschato-0057	28	2	0	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone StampZone
+extraictdvn00pith_page_003	Pithou_extraict-grandeur_1594_eschato-0137	31	7	7	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone StampZone
+extraictdvregist00fran_page_007	EtatsGeneraux_extraict-registre_1593_eschato-0098	29	7	4	partiel	MainZone-Continued MainZone-P MainZone-PStyled MarginTextZone-P NumberingZone QuireMarksZone
+extraictdvregist00fran_page_009	EtatsGeneraux_extraict-registre_1593_eschato-0098	28	5	3	partiel	MainZone-Continued MainZone-P MainZone-PStyled MarginTextZone-P NumberingZone
+extraictdvregist00fran_page_011	EtatsGeneraux_extraict-registre_1593_eschato-0098	31	4	3	partiel	MainZone-Continued MainZone-P MainZone-PStyled MarginTextZone-P NumberingZone QuireMarksZone
+extraictdvregist00fran_page_012	EtatsGeneraux_extraict-registre_1593_eschato-0098	28	5	5	partiel	MainZone-Continued MainZone-P MainZone-PStyled MarginTextZone-P NumberingZone
+extraictdvregist00fran_page_013	EtatsGeneraux_extraict-registre_1593_eschato-0098	31	5	4	partiel	MainZone-Continued MainZone-P MainZone-PStyled MarginTextZone-P NumberingZone QuireMarksZone
+extraictdvregist00fran_page_014	EtatsGeneraux_extraict-registre_1593_eschato-0098	29	4	4	partiel	MainZone-P MainZone-PStyled MarginTextZone-P NumberingZone
+extraictdvregist00fran_page_016	EtatsGeneraux_extraict-registre_1593_eschato-0098	34	9	8	partiel	MainZone-Continued MainZone-P MainZone-PStyled MarginTextZone-P NumberingZone
+extraictdvregist00fran_page_017	EtatsGeneraux_extraict-registre_1593_eschato-0098	28	8	6	partiel	MainZone-P MainZone-PStyled MarginTextZone-P NumberingZone
+haranguefaictepa00henr_page_005	HenriIII_harangue-estant_1586_eschato-0136	26	5	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+haranguefaictepa00henr_page_009	HenriIII_harangue-estant_1586_eschato-0136	24	19	19	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+haranguefaictepa00henr_page_013	HenriIII_harangue-estant_1586_eschato-0136	24	11	11	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+haranguefaictepa00henr_page_015	HenriIII_harangue-estant_1586_eschato-0136	33	10	10	partiel	MainZone-Continued NumberingZone QuireMarksZone
+haranguefaictepa00henr_page_019	HenriIII_harangue-estant_1586_eschato-0136	27	8	8	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+harangvefaicteav00dall_page_015	Anonyme_harangue_1588_eschato-0074	19	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+harangveov00vara_page_007	Varaine_harangue-duc_1589_eschato-0270	19	6	5	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+harangveov00vara_page_015	Varaine_harangue-duc_1589_eschato-0270	29	8	8	partiel	MainZone-Continued NumberingZone QuireMarksZone
+harangveov00vara_page_018	Varaine_harangue-duc_1589_eschato-0270	16	11	10	partiel	GraphicZone-Decoration MainZone-Continued MainZone-Dateline MainZone-Signed NumberingZone
+harangveov00vara_page_019	Varaine_harangue-duc_1589_eschato-0270	17	5	5	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg
+harangveprononce00coss_page_007	CosseBrissac_harangue-prononcee_1589_ustc-20278	31	7	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+histoireampleett00lach_page_007	LaChatre_histoire-memorables_1588_ustc-10307	18	4	2	personne	TitlePageZone
+histoireampleett00lach_page_010	LaChatre_histoire-memorables_1588_ustc-10307	34	11	8	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_011	LaChatre_histoire-memorables_1588_ustc-10307	36	5	3	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_012	LaChatre_histoire-memorables_1588_ustc-10307	35	7	3	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_013	LaChatre_histoire-memorables_1588_ustc-10307	35	9	5	personne	MainZone-Continued MainZone-P NumberingZone RunningTitleZone
+histoireampleett00lach_page_014	LaChatre_histoire-memorables_1588_ustc-10307	35	10	6	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_017	LaChatre_histoire-memorables_1588_ustc-10307	36	6	3	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_018	LaChatre_histoire-memorables_1588_ustc-10307	34	7	2	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_019	LaChatre_histoire-memorables_1588_ustc-10307	36	9	4	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_020	LaChatre_histoire-memorables_1588_ustc-10307	34	5	2	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_021	LaChatre_histoire-memorables_1588_ustc-10307	35	6	2	personne	MainZone-Continued MainZone-P NumberingZone RunningTitleZone
+histoireampleett00lach_page_022	LaChatre_histoire-memorables_1588_ustc-10307	35	8	7	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_023	LaChatre_histoire-memorables_1588_ustc-10307	36	13	11	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_024	LaChatre_histoire-memorables_1588_ustc-10307	34	5	4	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_025	LaChatre_histoire-memorables_1588_ustc-10307	36	9	7	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_026	LaChatre_histoire-memorables_1588_ustc-10307	34	12	10	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_027	LaChatre_histoire-memorables_1588_ustc-10307	36	7	4	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_028	LaChatre_histoire-memorables_1588_ustc-10307	34	6	1	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_029	LaChatre_histoire-memorables_1588_ustc-10307	35	10	4	personne	MainZone-Continued NumberingZone RunningTitleZone
+histoireampleett00lach_page_030	LaChatre_histoire-memorables_1588_ustc-10307	35	5	1	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_031	LaChatre_histoire-memorables_1588_ustc-10307	36	8	2	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_032	LaChatre_histoire-memorables_1588_ustc-10307	34	2	0	personne	MainZone-Continued RunningTitleZone
+histoireampleett00lach_page_033	LaChatre_histoire-memorables_1588_ustc-10307	36	6	4	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_034	LaChatre_histoire-memorables_1588_ustc-10307	34	8	3	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_035	LaChatre_histoire-memorables_1588_ustc-10307	36	5	1	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_036	LaChatre_histoire-memorables_1588_ustc-10307	34	4	2	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_037	LaChatre_histoire-memorables_1588_ustc-10307	35	7	3	personne	MainZone-Continued NumberingZone RunningTitleZone
+histoireampleett00lach_page_038	LaChatre_histoire-memorables_1588_ustc-10307	35	10	7	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_039	LaChatre_histoire-memorables_1588_ustc-10307	36	11	8	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_040	LaChatre_histoire-memorables_1588_ustc-10307	34	7	4	personne	MainZone-Continued RunningTitleZone
+histoireampleett00lach_page_042	LaChatre_histoire-memorables_1588_ustc-10307	34	8	3	personne	MainZone-Continued RunningTitleZone
+histoireampleett00lach_page_044	LaChatre_histoire-memorables_1588_ustc-10307	34	7	1	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_045	LaChatre_histoire-memorables_1588_ustc-10307	35	4	1	personne	MainZone-Continued MainZone-P NumberingZone RunningTitleZone
+histoireampleett00lach_page_046	LaChatre_histoire-memorables_1588_ustc-10307	35	7	5	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_047	LaChatre_histoire-memorables_1588_ustc-10307	36	5	2	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_049	LaChatre_histoire-memorables_1588_ustc-10307	36	7	3	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_050	LaChatre_histoire-memorables_1588_ustc-10307	34	13	12	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_051	LaChatre_histoire-memorables_1588_ustc-10307	36	4	3	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_052	LaChatre_histoire-memorables_1588_ustc-10307	34	3	0	personne	MainZone-Continued RunningTitleZone
+histoireampleett00lach_page_053	LaChatre_histoire-memorables_1588_ustc-10307	35	8	4	personne	MainZone-Continued MainZone-P NumberingZone RunningTitleZone
+histoireampleett00lach_page_054	LaChatre_histoire-memorables_1588_ustc-10307	35	8	5	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_055	LaChatre_histoire-memorables_1588_ustc-10307	36	9	3	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_056	LaChatre_histoire-memorables_1588_ustc-10307	33	6	5	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_058	LaChatre_histoire-memorables_1588_ustc-10307	34	8	2	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_059	LaChatre_histoire-memorables_1588_ustc-10307	36	14	4	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_060	LaChatre_histoire-memorables_1588_ustc-10307	34	2	0	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_062	LaChatre_histoire-memorables_1588_ustc-10307	35	4	0	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_063	LaChatre_histoire-memorables_1588_ustc-10307	36	11	6	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_064	LaChatre_histoire-memorables_1588_ustc-10307	34	11	5	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_065	LaChatre_histoire-memorables_1588_ustc-10307	36	6	3	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_066	LaChatre_histoire-memorables_1588_ustc-10307	34	7	4	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_067	LaChatre_histoire-memorables_1588_ustc-10307	36	8	3	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_068	LaChatre_histoire-memorables_1588_ustc-10307	34	12	6	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_069	LaChatre_histoire-memorables_1588_ustc-10307	34	8	6	personne	MainZone-Continued MainZone-P NumberingZone RunningTitleZone
+histoireampleett00lach_page_070	LaChatre_histoire-memorables_1588_ustc-10307	35	7	5	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_072	LaChatre_histoire-memorables_1588_ustc-10307	33	6	1	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_073	LaChatre_histoire-memorables_1588_ustc-10307	36	3	0	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_074	LaChatre_histoire-memorables_1588_ustc-10307	34	7	5	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_075	LaChatre_histoire-memorables_1588_ustc-10307	36	4	3	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_076	LaChatre_histoire-memorables_1588_ustc-10307	35	4	2	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_077	LaChatre_histoire-memorables_1588_ustc-10307	35	6	3	personne	MainZone-Continued NumberingZone RunningTitleZone
+histoireampleett00lach_page_078	LaChatre_histoire-memorables_1588_ustc-10307	35	12	10	personne	MainZone-Continued QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_079	LaChatre_histoire-memorables_1588_ustc-10307	36	7	1	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_080	LaChatre_histoire-memorables_1588_ustc-10307	34	9	2	personne	MainZone-Continued RunningTitleZone
+histoireampleett00lach_page_081	LaChatre_histoire-memorables_1588_ustc-10307	36	7	4	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_083	LaChatre_histoire-memorables_1588_ustc-10307	36	15	7	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_084	LaChatre_histoire-memorables_1588_ustc-10307	34	8	4	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_085	LaChatre_histoire-memorables_1588_ustc-10307	35	9	4	personne	MainZone-Continued MainZone-P NumberingZone RunningTitleZone
+histoireampleett00lach_page_086	LaChatre_histoire-memorables_1588_ustc-10307	35	10	7	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_087	LaChatre_histoire-memorables_1588_ustc-10307	36	5	4	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_089	LaChatre_histoire-memorables_1588_ustc-10307	36	11	3	personne	MainZone-Continued NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_090	LaChatre_histoire-memorables_1588_ustc-10307	34	7	1	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_091	LaChatre_histoire-memorables_1588_ustc-10307	35	7	5	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_092	LaChatre_histoire-memorables_1588_ustc-10307	34	6	3	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_093	LaChatre_histoire-memorables_1588_ustc-10307	34	8	3	personne	MainZone-P NumberingZone RunningTitleZone
+histoireampleett00lach_page_094	LaChatre_histoire-memorables_1588_ustc-10307	34	5	2	personne	MainZone-Continued MainZone-P QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_095	LaChatre_histoire-memorables_1588_ustc-10307	36	12	7	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_096	LaChatre_histoire-memorables_1588_ustc-10307	34	5	1	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_097	LaChatre_histoire-memorables_1588_ustc-10307	36	9	6	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_098	LaChatre_histoire-memorables_1588_ustc-10307	34	6	2	personne	MainZone-P RunningTitleZone
+histoireampleett00lach_page_099	LaChatre_histoire-memorables_1588_ustc-10307	36	8	4	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_100	LaChatre_histoire-memorables_1588_ustc-10307	34	7	3	personne	MainZone-Continued RunningTitleZone
+histoireampleett00lach_page_101	LaChatre_histoire-memorables_1588_ustc-10307	35	5	0	personne	MainZone-P NumberingZone RunningTitleZone
+histoireampleett00lach_page_102	LaChatre_histoire-memorables_1588_ustc-10307	33	5	4	personne	MainZone-Continued QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_103	LaChatre_histoire-memorables_1588_ustc-10307	36	4	2	personne	MainZone-DropCapital MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_104	LaChatre_histoire-memorables_1588_ustc-10307	34	5	2	personne	MainZone-Continued MainZone-P RunningTitleZone
+histoireampleett00lach_page_105	LaChatre_histoire-memorables_1588_ustc-10307	35	4	3	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+histoireampleett00lach_page_106	LaChatre_histoire-memorables_1588_ustc-10307	33	7	2	personne	MainZone-Continued RunningTitleZone
+histoireampleett00lach_page_108	LaChatre_histoire-memorables_1588_ustc-10307	16	7	3	personne	GraphicZone-Decoration MainZone-Continued MainZone-PStyled MarginTextZone-ManuscriptAddendum RunningTitleZone
+hymnetriomphalsu00frop_page_011	FROP_hymne_1573_eschato-0053	22	6	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+hymnetriomphalsu00frop_page_012	FROP_hymne_1573_eschato-0053	22	11	11	partiel	MainZone-Continued MainZone-PStyled MainZone-Signed
+hymnetriomphalsu00frop_page_015	FROP_hymne_1573_eschato-0053	25	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg
+ladeclarationdes00maye_page_007	Mayenne_declaration-princes_1589_ustc-16141	24	8	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+ladeclarationdes00maye_page_008	Mayenne_declaration-princes_1589_ustc-16141	23	8	8	partiel	MainZone-Continued NumberingZone
+ladefaite00unse_page_007	Anonyme_defaite_1589_eschato-0085	22	9	8	partiel	MainZone-Continued NumberingZone
+ladefaite00unse_page_009	Anonyme_defaite_1589_eschato-0085	23	10	8	partiel	MainZone-Continued NumberingZone QuireMarksZone
+ladeffaitedetroi00pill_page_005	Anonyme_deffaicte_1587_ustc-11850	11	6	5	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+laharanguefaicte00henr_page_009	HenriIII_harangue-ouverture_1588_ustc-11592	25	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+laharanguefaicte00henr_page_032	HenriIII_harangue-ouverture_1588_ustc-11592	19	3	2	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg
+laharanguefaicte00henr_page_033	HenriIII_harangue-ouverture_1588_ustc-11592	20	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MainZone-PStyled MainZone-Signed
+laharanguefaicte00henr_page_036	HenriIII_harangue-ouverture_1588_ustc-11592	27	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MainZone-PStyled MainZone-Signed
+lalettreduroyden00pari_page_014	Anonyme_lettre-nauarre_1589_eschato-0086	23	8	8	partiel	MainZone-Continued NumberingZone
+laligvetres00unse_page_009	Anonyme_ligue_1589_eschato-0087	18	5	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+laprotestations00unse_page_009	Anonyme_protestation-villes_1585_ustc-1651	22	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+lareceptiondvroy00unse_page_019	Anonyme_reception_1574_eschato-0059	31	8	8	partiel	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+lareceptiondvroy00unse_page_028	Anonyme_reception_1574_eschato-0059	15	4	4	partiel	GraphicZone-Decoration MainZone-Head MainZone-PStyled MainZone-Signed
+laremonstrancesv00fran_page_003	EtatsGeneraux_remonstrance-susdicte_1588_eschato-0117	37	10	4	partiel	MainZone-DropCapital MainZone-Head MainZone-P MainZone-PStyled MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+laremonstrancesv00fran_page_020	EtatsGeneraux_remonstrance-susdicte_1588_eschato-0117	34	9	9	partiel	MainZone-Continued NumberingZone
+laresponsefaicte00mont_page_005	Montmorency_response-mareschal_1565_ustc-2429	21	10	4	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+lasvitedesremons00unse_page_005	Anonyme_suite_1588_ustc-8073	26	8	4	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+latemeraireentre00pari_page_011	Anonyme_temeraire_1589_ustc-10938	22	8	8	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-P NumberingZone QuireMarksZone
+latemeraireentre00pari_page_012	Anonyme_temeraire_1589_ustc-10938	23	9	9	partiel	MainZone-Continued NumberingZone
+ledispositif00unse_page_009	Anonyme_dispositif_1588_eschato-0075	10	5	5	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+ledispositif00unse_page_010	Anonyme_dispositif_1588_eschato-0075	29	12	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-PLabelled MarginTextZone-ManuscriptAddendum NumberingZone
+ledispositif00unse_page_011	Anonyme_dispositif_1588_eschato-0075	30	4	4	partiel	MainZone-Continued MainZone-PLabelled MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+ledispositif00unse_page_024	Anonyme_dispositif_1588_eschato-0075	29	5	5	partiel	MainZone-Continued MainZone-PLabelled NumberingZone QuireMarksZone
+ledispositif00unse_page_031	Anonyme_dispositif_1588_eschato-0075	28	6	5	partiel	MainZone-Continued MainZone-PLabelled NumberingZone
+lemanifestedelaf00unse_page_007	Anonyme_manifeste_1590_eschato-0094	30	4	4	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+lemercimentdesca00unse_page_022	Anonyme_merciment_1589_eschato-0088	25	5	4	partiel	MainZone-Continued MainZone-PStyled NumberingZone
+lepovvoiretcommi00cath_0_page_020	Pape_pouvoir_1592_eschato-0097	23	6	5	partiel	MainZone-Continued MainZone-Dateline MainZone-PStyled MainZone-Signed NumberingZone
+lepovvoiretpviss00sain_page_029	Ligue_pouvoir_1589_eschato-0265	19	2	2	partiel	MainZone-DropCapital MainZone-Head MainZone-P MainZone-Signed
+leremercimentdes00unse_page_007	Anonyme_remerciment_1589_leremercimentdes00unse	24	6	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+leremercimentdes00unse_page_011	Anonyme_remerciment_1589_leremercimentdes00unse	29	18	18	partiel	MainZone-Continued NumberingZone QuireMarksZone
+lesarrestsdedern00fran_page_007	ParlementParis_arrests-derniere_1573_eschato-0054	19	5	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+lesarrestsdedern00fran_page_019	ParlementParis_arrests-derniere_1573_eschato-0054	22	7	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MainZone-PStyled
+lescruautezsangu00unse_page_003	Anonyme_cruautez_1589_ustc-10324	13	9	8	personne	TitlePageZone
+lescruautezsangu00unse_page_004	Anonyme_cruautez_1589_ustc-10324	7	4	4	personne	MarginTextZone-ManuscriptAddendum StampZone
+lescruautezsangu00unse_page_005	Anonyme_cruautez_1589_ustc-10324	30	9	4	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MainZone-PStyled MarginTextZone-ManuscriptAddendum QuireMarksZone
+lescruautezsangu00unse_page_006	Anonyme_cruautez_1589_ustc-10324	33	17	11	personne	MainZone-Continued NumberingZone
+lescruautezsangu00unse_page_007	Anonyme_cruautez_1589_ustc-10324	34	11	9	personne	MainZone-Continued NumberingZone QuireMarksZone
+lescruautezsangu00unse_page_008	Anonyme_cruautez_1589_ustc-10324	33	13	7	personne	MainZone-Continued NumberingZone
+lescruautezsangu00unse_page_009	Anonyme_cruautez_1589_ustc-10324	33	13	9	personne	MainZone-Continued NumberingZone
+lescruautezsangu00unse_page_010	Anonyme_cruautez_1589_ustc-10324	34	13	8	personne	MainZone-Continued NumberingZone QuireMarksZone
+lescruautezsangu00unse_page_011	Anonyme_cruautez_1589_ustc-10324	34	7	5	personne	MainZone-Continued NumberingZone QuireMarksZone
+lescruautezsangu00unse_page_012	Anonyme_cruautez_1589_ustc-10324	19	6	4	personne	MainZone-Continued NumberingZone
+lescruautezsangu00unse_page_013	Anonyme_cruautez_1589_ustc-10324	22	6	5	personne	MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+lescruautezsangu00unse_page_014	Anonyme_cruautez_1589_ustc-10324	22	5	5	personne	MainZone-Continued
+lescruautezsangu00unse_page_015	Anonyme_cruautez_1589_ustc-10324	22	8	7	personne	MainZone-Continued
+lescruautezsangu00unse_page_016	Anonyme_cruautez_1589_ustc-10324	13	5	5	personne	MainZone-Continued MainZone-PStyled
+lescruautezsangu00unse_page_017	Anonyme_cruautez_1589_ustc-10324	14	3	0	personne	MainZone-Head MainZone-PStyled
+lesdestineesdela00bine_page_063	Binet_destinees_1594_eschato-0178	9	0	0	partiel	GraphicZone MainZone-Head MainZone-PStyled
+lesdovzereiglesd00pico_page_008	PicoDellaMirandola_douze_1565_eschato-0266	46	11	10	partiel	MainZone-Continued MainZone-Head MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+lesdovzereiglesd00pico_page_011	PicoDellaMirandola_douze_1565_eschato-0266	35	6	4	partiel	MainZone-Continued MainZone-Head MainZone-P MarginTextZone-P NumberingZone RunningTitleZone
+lesdovzereiglesd00pico_page_014	PicoDellaMirandola_douze_1565_eschato-0266	37	9	6	partiel	MainZone-Continued MainZone-Head MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+lesdovzereiglesd00pico_page_016	PicoDellaMirandola_douze_1565_eschato-0266	36	5	5	partiel	MainZone-Continued MainZone-Head MainZone-P MarginTextZone-P NumberingZone QuireMarksZone RunningTitleZone
+lesermentdelasai00thie_page_001	Ligue_serment_1589_eschato-0009	10	3	2	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+lesermentdelasai00thie_page_004	Ligue_serment_1589_eschato-0009	22	7	4	personne	MainZone-Continued MainZone-P NumberingZone
+lesermentdelasai00thie_page_005	Ligue_serment_1589_eschato-0009	23	7	3	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+lesermentdelasai00thie_page_006	Ligue_serment_1589_eschato-0009	22	6	5	personne	MainZone-Continued NumberingZone
+lesermentdelasai00thie_page_007	Ligue_serment_1589_eschato-0009	20	5	2	personne	MainZone-Continued MainZone-Signed NumberingZone
+leslettresroyavx00henr_page_015	HenriIII_lettres-royaux_1589_eschato-0271	18	4	2	partiel	MainZone-DropCapital MainZone-Head MainZone-Lg MainZone-PStyled MainZone-Signed
+lesproposquelero00fran_page_003	HenriIII_propos_1588_ustc-11596	19	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+lesregretsdemada00hlot_page_005	Anonyme_regrets_1589_ustc-34623	10	6	5	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+lesregretsdemada00hlot_page_013	Anonyme_regrets_1589_ustc-34623	24	8	8	partiel	MainZone-Continued MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+lettredelillu00mont_page_002	Montalto_lettre-illustrissime_1589_ustc-12355	21	13	13	personne	MainZone-Continued NumberingZone
+lettredelillu00mont_page_003	Montalto_lettre-illustrissime_1589_ustc-12355	22	9	9	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+lettredelillu00mont_page_005	Montalto_lettre-illustrissime_1589_ustc-12355	18	7	5	personne	MainZone-Continued MainZone-Signed NumberingZone
+lettredemonseign00neve_page_003	Nevers_lettre-presentee_1588_ustc-9296	10	4	2	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+lettredemonseign00neve_page_004	Nevers_lettre-presentee_1588_ustc-9296	20	10	6	partiel	MainZone-DropCapital MainZone-P MarginTextZone-ManuscriptAddendum
+lettredemonsievr00bodi_page_007	Bodin_lettre-bodin_1590_eschato-0127	30	9	8	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+lettredemonsievr00bodi_page_013	Bodin_lettre-bodin_1590_eschato-0127	34	9	9	partiel	MainZone-Continued NumberingZone QuireMarksZone
+lettredemonsievr00bodi_page_014	Bodin_lettre-bodin_1590_eschato-0127	33	8	8	partiel	MainZone-Continued NumberingZone
+lettredemonsievr00bodi_page_015	Bodin_lettre-bodin_1590_eschato-0127	34	8	8	partiel	MainZone-Continued NumberingZone QuireMarksZone
+lettredemonsievr00bodi_page_023	Bodin_lettre-bodin_1590_eschato-0127	14	5	4	partiel	MainZone-Continued MainZone-P MainZone-PStyled MainZone-Signed NumberingZone QuireMarksZone
+lettreduroydenav00henr_page_023	HenriIV_lettre-navarre_1589_eschato-0123	24	7	7	partiel	MainZone-Continued NumberingZone QuireMarksZone
+lettredvngenti00lapl_page_014	LaPlace_lettre-gentil_1589_eschato-0089	17	5	5	partiel	MainZone-Continued MainZone-Dateline MainZone-Signed NumberingZone
+lettredvngenti00lapl_page_016	LaPlace_lettre-gentil_1589_eschato-0089	13	1	1	partiel	MainZone-Continued MainZone-Dateline MainZone-Signed NumberingZone
+lettredvnliev00unse_page_001	Anonyme_advis-lieutenant_1589_ustc-9238	11	5	4	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+lettresdecommiss00fran_0_page_001	Roi_lettres-francs_1571_eschato-0051	9	2	2	partiel	StampZone TitlePageZone
+lettresdecommiss00fran_0_page_010	Roi_lettres-francs_1571_eschato-0051	15	0	0	partiel	MainZone-Continued MainZone-PLabelled MainZone-PStyled MainZone-Signed
+lettresdecommiss00fran_page_007	CharlesIX_lettres-execution_1564_eschato-0267	13	4	4	partiel	StampZone TitlePageZone
+lettresdecommiss00fran_page_022	CharlesIX_lettres-execution_1564_eschato-0267	10	2	2	partiel	MainZone-Dateline MainZone-P MainZone-PStyled MainZone-Signed
+lettresduroypovr00fran_page_010	Roi_lettres-payement_1566_eschato-0039	18	5	5	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed
+lettresdvn00unse_page_011	Pithou_lettres-francois_1594_lettresdvn00unse	28	3	3	partiel	MainZone-Continued MainZone-Item MainZone-P NumberingZone
+lettresdvn00unse_page_012	Pithou_lettres-francois_1594_lettresdvn00unse	29	3	3	partiel	MainZone-Item MainZone-P NumberingZone QuireMarksZone
+lettresdvn00unse_page_025	Pithou_lettres-francois_1594_lettresdvn00unse	29	2	2	partiel	MainZone-P MainZone-PQuoted NumberingZone QuireMarksZone
+lettresdvn00unse_page_027	Pithou_lettres-francois_1594_lettresdvn00unse	28	3	3	partiel	MainZone-Continued MainZone-P MainZone-PQuoted NumberingZone
+lettresdvn00unse_page_028	Pithou_lettres-francois_1594_lettresdvn00unse	27	3	3	partiel	GraphicZone-Decoration MainZone-Continued MainZone-P MainZone-PQuoted MainZone-PStyled NumberingZone
+lettrespatentesd00fra_0qj_page_011	Hotman_lettres-declaratives_1588_eschato-0108	22	2	2	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed NumberingZone QuireMarksZone
+lettrespatentesd00fra_0qj_page_019	Hotman_lettres-declaratives_1588_eschato-0108	24	9	7	partiel	MainZone-DropCapital MainZone-Head MainZone-P
+lettrespatentesd00fra_g4i_page_003	ParlementParis_lettres-tenir_1583_eschato-0106	24	5	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+lettrespatentesd00fra_g4i_page_005	ParlementParis_lettres-tenir_1583_eschato-0106	30	9	9	partiel	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+lettrespatentesd00fra_g4i_page_007	ParlementParis_lettres-tenir_1583_eschato-0106	29	9	9	partiel	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone
+lettrespatentesd00fra_g4i_page_012	ParlementParis_lettres-tenir_1583_eschato-0106	26	4	4	partiel	MainZone-Continued MainZone-P MainZone-PStyled MainZone-Signed NumberingZone
+lettrespatentesd00fra_g4i_page_013	ParlementParis_lettres-tenir_1583_eschato-0106	29	8	7	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+lettrespatentesd00fra_nvz_page_005	Roi_lettres-restablissement_1594_eschato-0272	15	4	2	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+lettrespatentesd00fra_nvz_page_006	Roi_lettres-restablissement_1594_eschato-0272	30	11	6	partiel	MainZone-DropCapital MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone
+lettrespatentesd00fra_nvz_page_007	Roi_lettres-restablissement_1594_eschato-0272	25	10	9	partiel	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone
+lettrespatentese00fran_1_page_020	Anonyme_lettres-forme_1594_eschato-0099	28	5	5	partiel	MainZone-DropCapital MainZone-Head MainZone-P NumberingZone
+lettrespattesdvr00fran_0_page_001	Roi_lettres-portants_1565_eschato-0003	14	5	4	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+lettrespattesdvr00fran_0_page_004	Roi_lettres-portants_1565_eschato-0003	22	7	4	personne	MainZone-Continued
+lettrespattesdvr00fran_0_page_005	Roi_lettres-portants_1565_eschato-0003	23	4	2	personne	MainZone-Continued MainZone-P QuireMarksZone
+lettrespattesdvr00fran_0_page_006	Roi_lettres-portants_1565_eschato-0003	22	6	3	personne	MainZone-Continued MainZone-P
+lettrespattesdvr00fran_0_page_007	Roi_lettres-portants_1565_eschato-0003	22	7	3	personne	MainZone-Continued
+lettrespattesdvr00fran_0_page_008	Roi_lettres-portants_1565_eschato-0003	21	10	10	personne	MainZone-Continued MainZone-P MainZone-Signed
+lettrespattesdvr00fran_1_page_001	Roi_lettres-renvoye_1566_eschato-0004	16	7	5	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+lettrespattesdvr00fran_1_page_002	Roi_lettres-renvoye_1566_eschato-0004	26	9	3	personne	MainZone-Head MainZone-P
+lettrespattesdvr00fran_1_page_003	Roi_lettres-renvoye_1566_eschato-0004	19	4	2	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+lettrespattesdvr00fran_1_page_004	Roi_lettres-renvoye_1566_eschato-0004	22	10	7	personne	MainZone-Continued
+lettrespattesdvr00fran_1_page_005	Roi_lettres-renvoye_1566_eschato-0004	23	7	5	personne	MainZone-Continued MainZone-P QuireMarksZone
+lettrespattesdvr00fran_1_page_006	Roi_lettres-renvoye_1566_eschato-0004	22	8	6	personne	MainZone-Continued MainZone-P
+lettrespattesdvr00fran_1_page_007	Roi_lettres-renvoye_1566_eschato-0004	22	8	5	personne	MainZone-Continued MainZone-P
+lettrespattesdvr00fran_1_page_008	Roi_lettres-renvoye_1566_eschato-0004	11	5	4	personne	MainZone-P MainZone-PStyled MainZone-Signed
+levraydiscoursde00henr_page_014	HenriIII_vray-bataille_1569_ustc-10775	21	8	8	partiel	MainZone-Continued QuireMarksZone
+levraydiscoursde00henr_page_022	HenriIII_vray-bataille_1569_ustc-10775	19	4	3	partiel	MainZone-DropCapital MainZone-Head MainZone-PStyled MainZone-Signed
+lhistoire00unse_0_page_017	Anonyme_histoire-memorable_1566_eschato-0124	22	5	5	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+lhistoire00unse_0_page_060	Anonyme_histoire-memorable_1566_eschato-0124	31	9	7	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone
+lhistoire00unse_0_page_064	Anonyme_histoire-memorable_1566_eschato-0124	23	4	4	partiel	MainZone-Continued MainZone-Head MainZone-Lg MainZone-P MainZone-PQuoted MainZone-PStyled NumberingZone
+litearchiecontre00unse_page_008	Anonyme_litearchie_1587_eschato-0202	37	0	0	partiel	MainZone-Item MarginTextZone-P RunningTitleZone
+litearchiecontre00unse_page_010	Anonyme_litearchie_1587_eschato-0202	38	0	0	partiel	MainZone-Continued MainZone-Item MarginTextZone-P RunningTitleZone
+lordretenvalarri00lyon_page_013	Anonyme_ordre_1574_eschato-0058	23	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+memoireadu00duti_page_029	DuTillet_memoire-aduis_1594_eschato-0100	26	6	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MainZone-PStyled NumberingZone QuireMarksZone
+memoiresetremons00unse_page_015	Anonyme_memoires-paix_1575_eschato-0229	30	0	0	partiel	MainZone-Continued MarginTextZone-P NumberingZone QuireMarksZone
+memoiressemezpar00pari_page_005	Anonyme_memoires-semez_1588_ustc-9347	20	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ned-kbn-all-00014124-001_page_012	Anonyme_discours-veritable_1576_eschato-0061	13	7	5	partiel	DigitizationArtefactZone MarginTextZone-ManuscriptAddendum TitlePageZone
+ned-kbn-all-00014124-001_page_014	Anonyme_discours-veritable_1576_eschato-0061	34	4	4	partiel	DigitizationArtefactZone MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+ned-kbn-all-00014124-001_page_015	Anonyme_discours-veritable_1576_eschato-0061	31	8	8	partiel	DigitizationArtefactZone MainZone-P QuireMarksZone
+ned-kbn-all-00014124-001_page_016	Anonyme_discours-veritable_1576_eschato-0061	31	5	5	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P QuireMarksZone
+ned-kbn-all-00014124-001_page_018	Anonyme_discours-veritable_1576_eschato-0061	24	5	5	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P MainZone-Signed
+ned-kbn-all-00014170-001_page_006	Anonyme_requeste-presentee_1578_ustc-4162	29	3	3	partiel	DigitizationArtefactZone MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ned-kbn-all-00014170-001_page_010	Anonyme_requeste-presentee_1578_ustc-4162	29	9	7	partiel	DigitizationArtefactZone MainZone-Continued NumberingZone QuireMarksZone
+ned-kbn-all-00014170-001_page_013	Anonyme_requeste-presentee_1578_ustc-4162	28	6	5	partiel	DigitizationArtefactZone MainZone-Continued NumberingZone QuireMarksZone
+ned-kbn-all-00014170-001_page_014	Anonyme_requeste-presentee_1578_ustc-4162	29	5	5	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+ned-kbn-all-00014170-001_page_025	Anonyme_requeste-presentee_1578_ustc-4162	11	2	2	partiel	DigitizationArtefactZone GraphicZone-Decoration MainZone-Continued MainZone-PStyled NumberingZone StampZone
+ned-kbn-all-00014182-001_page_004	Anjou_lettre-escripte_1578_eschato-0063	14	7	6	partiel	DigitizationArtefactZone MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+ned-kbn-all-00014182-001_page_006	Anjou_lettre-escripte_1578_eschato-0063	28	4	4	partiel	DigitizationArtefactZone GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ned-kbn-all-00014182-001_page_009	Anjou_lettre-escripte_1578_eschato-0063	25	3	3	partiel	DigitizationArtefactZone MainZone-Continued MainZone-Dateline MainZone-P MainZone-PStyled MainZone-Signed NumberingZone
+ned-kbn-all-00014182-001_page_010	Anjou_lettre-escripte_1578_eschato-0063	27	5	5	partiel	DigitizationArtefactZone MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ned-kbn-all-00014182-001_page_024	Anjou_lettre-escripte_1578_eschato-0063	16	1	1	partiel	DigitizationArtefactZone GraphicZone-Decoration MainZone-Continued MainZone-P MainZone-PStyled NumberingZone
+ned-kbn-all-00014228-001_page_046	Anonyme_brief-negotiation_1579_eschato-0194	5	0	0	partiel	DigitizationArtefactZone MainZone-Lg
+ned-kbn-all-00014276-001_page_014	Anonyme_vray-advenu_1582_eschato-0067	11	1	1	partiel	DigitizationArtefactZone StampZone TitlePageZone
+ned-kbn-all-00014276-001_page_018	Anonyme_vray-advenu_1582_eschato-0067	41	6	6	partiel	DigitizationArtefactZone MainZone-Continued QuireMarksZone
+ned-kbn-all-00014276-001_page_019	Anonyme_vray-advenu_1582_eschato-0067	39	22	22	partiel	DigitizationArtefactZone MainZone-Continued MainZone-Head MainZone-P QuireMarksZone
+ned-kbn-all-00014276-001_page_020	Anonyme_vray-advenu_1582_eschato-0067	29	2	2	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P MainZone-PStyled QuireMarksZone
+ned-kbn-all-00014276-001_page_021	Anonyme_vray-advenu_1582_eschato-0067	14	1	1	partiel	DigitizationArtefactZone MainZone-P MainZone-PStyled StampZone
+ned-kbn-all-00014347-001_page_004	Charles_declaration-causes_1585_eschato-0273	17	8	3	partiel	DigitizationArtefactZone MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+ned-kbn-all-00014347-001_page_005	Charles_declaration-causes_1585_eschato-0273	27	8	7	partiel	DigitizationArtefactZone MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ned-kbn-all-00014347-001_page_006	Charles_declaration-causes_1585_eschato-0273	30	5	5	partiel	DigitizationArtefactZone MainZone-Continued NumberingZone QuireMarksZone
+ned-kbn-all-00014347-001_page_007	Charles_declaration-causes_1585_eschato-0273	29	11	10	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+ned-kbn-all-00014347-001_page_019	Charles_declaration-causes_1585_eschato-0273	32	3	3	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P MainZone-Signed NumberingZone StampZone
+ned-kbn-all-00014416-001_page_006	Anonyme_edict-establissement_1588_eschato-0071	26	4	4	partiel	DigitizationArtefactZone GraphicZone-Decoration MainZone-DropCapital MainZone-P QuireMarksZone
+ned-kbn-all-00014416-001_page_011	Anonyme_edict-establissement_1588_eschato-0071	27	7	7	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P QuireMarksZone
+ned-kbn-all-00014416-001_page_013	Anonyme_edict-establissement_1588_eschato-0071	27	5	5	partiel	DigitizationArtefactZone MainZone-Continued MainZone-P QuireMarksZone
+ned-kbn-all-00014416-001_page_014	Anonyme_edict-establissement_1588_eschato-0071	14	4	4	partiel	DigitizationArtefactZone MainZone-Head MainZone-P MainZone-PStyled MainZone-Signed
+ned-kbn-all-00014416-001_page_015	Anonyme_edict-establissement_1588_eschato-0071	29	5	5	partiel	DigitizationArtefactZone MainZone-DropCapital MainZone-Head MainZone-P MainZone-Signed StampZone
+novvelledelavenv00pn_page_001	PN_nouvelle_1587_eschato-0012	17	4	2	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+novvelledelavenv00pn_page_003	PN_nouvelle_1587_eschato-0012	29	3	1	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone
+novvelledelavenv00pn_page_004	PN_nouvelle_1587_eschato-0012	31	9	6	personne	MainZone-Continued NumberingZone
+novvelledelavenv00pn_page_007	PN_nouvelle_1587_eschato-0012	32	2	0	personne	MainZone-Continued MarginTextZone-ManuscriptAddendum NumberingZone
+novvelledelavenv00pn_page_008	PN_nouvelle_1587_eschato-0012	23	6	4	personne	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed NumberingZone
+oraisonfunebrede00sorb_page_042	Sorbin_oraison-funebre_1578_eschato-0192	26	0	0	partiel	MainZone-Continued MarginTextZone-P RunningTitleZone
+ordonnanceduroyp00fran_0_page_001	Roi_ordonnance-deffendu_1563_eschato-0001	16	9	6	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+ordonnanceduroyp00fran_0_page_002	Roi_ordonnance-deffendu_1563_eschato-0001	18	5	3	personne	MainZone-DropCapital MainZone-Head MainZone-P
+ordonnanceduroyp00fran_0_page_003	Roi_ordonnance-deffendu_1563_eschato-0001	23	5	4	personne	MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+ordonnanceduroyp00fran_0_page_004	Roi_ordonnance-deffendu_1563_eschato-0001	22	5	2	personne	MainZone-Continued
+ordonnanceduroyp00fran_0_page_005	Roi_ordonnance-deffendu_1563_eschato-0001	23	3	3	personne	MainZone-Continued MainZone-PLabelled QuireMarksZone
+ordonnanceduroyp00fran_0_page_006	Roi_ordonnance-deffendu_1563_eschato-0001	22	4	1	personne	MainZone-Continued MainZone-PLabelled
+ordonnanceduroyp00fran_0_page_007	Roi_ordonnance-deffendu_1563_eschato-0001	22	8	4	personne	MainZone-Continued MainZone-P
+ordonnanceduroyp00fran_0_page_008	Roi_ordonnance-deffendu_1563_eschato-0001	18	2	0	personne	MainZone-P MainZone-Signed
+ordonnanceduroyp00fran_page_019	HenriIII_ordonnance-reformation_1583_eschato-0109	26	10	10	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ordonnanceduroyp00fran_page_024	HenriIII_ordonnance-reformation_1583_eschato-0109	20	6	5	partiel	MainZone-PStyled MainZone-Signed NumberingZone
+ordonnancedvroyc00fran_page_020	HenriIII_ordonnance-revocation_1584_eschato-0126	30	10	10	partiel	MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ordonnancedvroyc00fran_page_027	HenriIII_ordonnance-revocation_1584_eschato-0126	29	8	8	partiel	MainZone-Continued MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ordonnancedvroyc00fran_page_030	HenriIII_ordonnance-revocation_1584_eschato-0126	29	8	8	partiel	MainZone-Continued MainZone-Head MainZone-P NumberingZone QuireMarksZone
+ordonnancedvroyc00fran_page_041	HenriIII_ordonnance-revocation_1584_eschato-0126	24	2	2	partiel	GraphicZone-Decoration MainZone-Dateline MainZone-PStyled MainZone-Signed NumberingZone
+ordonnancedvroys00fran_page_009	Roi_ordonnance-police_1564_eschato-0274	14	4	4	partiel	StampZone TitlePageZone
+ordonnancegenera00fran_page_001	Roi_ordonnance-generalle_1571_eschato-0052	14	5	5	partiel	StampZone TitlePageZone
+ordonnancegenera00fran_page_035	Roi_ordonnance-generalle_1571_eschato-0052	20	5	4	partiel	MainZone-Continued MainZone-Dateline MainZone-P MainZone-Signed QuireMarksZone
+ordonnancesdvroy00nava_page_007	Navarre_ordonnances-navarre_1573_eschato-0121	24	10	10	partiel	MainZone-DropCapital MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+ordonnancesdvroy00nava_page_012	Navarre_ordonnances-navarre_1573_eschato-0121	22	15	15	partiel	MainZone-Continued MainZone-P QuireMarksZone
+ordonnancesdvroy00nava_page_013	Navarre_ordonnances-navarre_1573_eschato-0121	22	10	10	partiel	MainZone-Continued QuireMarksZone
+ordonnancesdvroy00nava_page_016	Navarre_ordonnances-navarre_1573_eschato-0121	22	8	8	partiel	MainZone-Continued QuireMarksZone
+originedelamalad00vara_page_007	Anonyme_origine_1589_ustc-35618	33	6	5	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+originedelamalad00vara_page_008	Anonyme_origine_1589_ustc-35618	31	13	11	partiel	MainZone-Continued NumberingZone
+originedelamalad00vara_page_014	Anonyme_origine_1589_ustc-35618	31	11	11	partiel	MainZone-Continued NumberingZone
+plevrsetsovspirs00guis_page_009	Guise_pleurs_1589_eschato-0090	17	7	7	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+plevrsetsovspirs00guis_page_023	Guise_pleurs_1589_eschato-0090	16	15	15	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg MarginTextZone-ManuscriptAddendum
+proclamationdela00fran_page_001	Angleterre_proclamation_1564_eschato-0002	11	7	4	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+proclamationdela00fran_page_003	Angleterre_proclamation_1564_eschato-0002	20	5	1	personne	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P QuireMarksZone
+proclamationdela00fran_page_004	Angleterre_proclamation_1564_eschato-0002	21	4	4	personne	MainZone-Continued MainZone-P
+proclamationdela00fran_page_006	Angleterre_proclamation_1564_eschato-0002	19	5	2	personne	MainZone-Head MainZone-PStyled
+propositiondelan00bauf_page_025	Bauffremont_proposition_1577_ustc-3740	22	8	6	partiel	MainZone-Continued MainZone-P NumberingZone QuireMarksZone RunningTitleZone
+propositiondemes00maye_page_001	Mayenne_proposition_1593_ustc-3031	18	4	3	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+propositiondespr00maye_page_005	Mayenne_proposition_1593_ustc-4181	22	7	5	partiel	MarginTextZone-ManuscriptAddendum TitlePageZone
+propostenusauroy00nive_page_008	Anonyme_propos_1588_ustc-8074	25	8	7	partiel	MainZone-Continued MainZone-PStyled NumberingZone
+protestationetse00maye_page_001	Mayenne_protestation-serment_1589_eschato-0017	16	4	4	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+protestationetse00maye_page_003	Mayenne_protestation-serment_1589_eschato-0017	23	10	7	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+protestationetse00maye_page_004	Mayenne_protestation-serment_1589_eschato-0017	22	7	5	personne	MainZone-Continued NumberingZone
+protestationetse00maye_page_005	Mayenne_protestation-serment_1589_eschato-0017	23	7	3	personne	MainZone-Continued NumberingZone QuireMarksZone
+protestationetse00maye_page_006	Mayenne_protestation-serment_1589_eschato-0017	23	5	3	personne	MainZone-Continued NumberingZone
+protestationetse00maye_page_007	Mayenne_protestation-serment_1589_eschato-0017	23	7	4	personne	MainZone-P NumberingZone
+protestationetse00maye_page_008	Mayenne_protestation-serment_1589_eschato-0017	22	7	3	personne	MainZone-Continued MainZone-P NumberingZone
+readvisetab00unse_page_011	Anonyme_readvis_1584_eschato-0133	32	7	7	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+readvisetab00unse_page_012	Anonyme_readvis_1584_eschato-0133	32	22	22	partiel	MainZone-Continued NumberingZone
+readvisetab00unse_page_018	Anonyme_readvis_1584_eschato-0133	32	10	10	partiel	MainZone-Continued NumberingZone
+readvisetab00unse_page_022	Anonyme_readvis_1584_eschato-0133	32	10	10	partiel	MainZone-P NumberingZone
+reglementqvemons00maye_page_001	Mayenne_reglement-duc_1593_eschato-0023	11	4	4	personne	TitlePageZone
+reglementqvemons00maye_page_003	Mayenne_reglement-duc_1593_eschato-0023	26	8	6	personne	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+reglementqvemons00maye_page_004	Mayenne_reglement-duc_1593_eschato-0023	23	2	0	personne	MainZone-Continued MainZone-P NumberingZone
+reglementqvemons00maye_page_005	Mayenne_reglement-duc_1593_eschato-0023	24	2	1	personne	MainZone-Continued MainZone-P NumberingZone QuireMarksZone
+reglementqvemons00maye_page_006	Mayenne_reglement-duc_1593_eschato-0023	23	8	5	personne	MainZone-P NumberingZone
+reglementqvemons00maye_page_007	Mayenne_reglement-duc_1593_eschato-0023	23	4	4	personne	MainZone-Continued MainZone-P NumberingZone
+remerciementfaic00bauf_page_007	Bauffremont_remerciement_1588_ustc-11567	25	5	2	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+remonstranceetco00bich_page_004	Anonyme_remonstrance-complaincte_1589_eschato-0116	32	3	3	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone
+remonstrancefaic00mont_page_007	Montholon_remonstrance-garde_1588_ustc-8985	20	4	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MainZone-PStyled MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+remonstrancefaic00mont_page_015	Montholon_remonstrance-garde_1588_ustc-8985	29	6	6	partiel	MainZone-Continued MainZone-Lg MainZone-P NumberingZone QuireMarksZone
+remonstrancefaic00mont_page_040	Montholon_remonstrance-garde_1588_ustc-8985	25	6	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MainZone-Signed
+remonstrancefait00riga_page_003	Epernon_remonstrance-espernon_1588_ustc-11577	21	7	6	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+remonstrancesalv00beau_page_008	Beauxamis_remonstrance-salutaire_1567_eschato-0183	30	0	0	partiel	MainZone-Continued MarginTextZone-P RunningTitleZone
+remonstrancesfai00unse_page_007	Anonyme_remonstrances-faictes_1589_ustc-5383	25	10	10	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+remonstrancesmon00unse_page_028	Anonyme_remonstrances-duc_1593_eschato-0111	30	6	6	partiel	MainZone-Continued NumberingZone
+remonstrancetous00bine_page_020	Anonyme_remonstrance-bons_1589_eschato-0091	15	3	3	partiel	MainZone-Continued MainZone-Dateline MainZone-PQuoted NumberingZone
+remstrancedemons00lhos_page_005	LHospital_remonstrance-chancelier_1566_eschato-0040	8	5	5	partiel	TitlePageZone
+reqvesteetremons00char_page_007	CharlesIX_requeste-peuple_1567_eschato-0042	29	4	4	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+reqvestepresente00guis_page_007	Guise_requeste-presentes_1589_eschato-0092	20	4	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+reqvestepresente00guis_page_017	Guise_requeste-presentes_1589_eschato-0092	24	8	8	partiel	MainZone-Continued MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+reqvestepresente00pari_page_001	Echevins_requeste-presentee_1589_eschato-0018	21	6	5	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+reqvestepresente00pari_page_003	Echevins_requeste-presentee_1589_eschato-0018	21	5	4	personne	MainZone-DropCapital MainZone-Head MainZone-P MainZone-PStyled NumberingZone QuireMarksZone
+reqvestepresente00pari_page_004	Echevins_requeste-presentee_1589_eschato-0018	22	7	4	personne	MainZone-Continued NumberingZone
+reqvestepresente00pari_page_006	Echevins_requeste-presentee_1589_eschato-0018	22	5	4	personne	MainZone-Continued NumberingZone
+reqvestepresente00pari_page_007	Echevins_requeste-presentee_1589_eschato-0018	21	2	2	personne	MainZone-Continued NumberingZone
+reqvestepresente00pari_page_008	Echevins_requeste-presentee_1589_eschato-0018	6	1	1	personne	MainZone-Continued MainZone-Signed NumberingZone
+reqvestepresente00unse_page_005	Anonyme_requeste-presentee_1588_ustc-11604	27	7	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone StampZone
+resolvtionsquelo00unse_page_003	Anonyme_resolutions_1588_eschato-0076	27	6	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+responcealanti00ruby_page_057	Rubys_responce-anti_1590_ustc-3937	42	0	0	partiel	MainZone-Continued MainZone-P MarginTextZone-P NumberingZone QuireMarksZone
+responcedvroysvr00fran_page_004	HenriIII_responce-presentee_1588_eschato-0077	22	8	8	partiel	MainZone-Continued NumberingZone
+responcedvroysvr00fran_page_006	HenriIII_responce-presentee_1588_eschato-0077	22	8	8	partiel	MainZone-Continued MainZone-P NumberingZone
+responcedvroysvr00fran_page_010	HenriIII_responce-presentee_1588_eschato-0077	22	10	10	partiel	MainZone-Continued MainZone-P NumberingZone
+responcedvroysvr00fran_page_015	HenriIII_responce-presentee_1588_eschato-0077	8	2	2	partiel	MainZone-Dateline MainZone-Signed NumberingZone
+responseal00coli_page_017	Coligny_response-interrogatoire_1563_eschato-0113	32	6	6	partiel	MainZone-Continued MainZone-PStyled
+responsedvpevple00mill_page_001	Anonyme_response-peuple_1589_eschato-0019	12	6	4	personne	MarginTextZone-ManuscriptAddendum TitlePageZone
+responsedvpevple00mill_page_003	Anonyme_response-peuple_1589_eschato-0019	25	8	6	personne	MainZone-DropCapital MainZone-Head MainZone-P NumberingZone QuireMarksZone
+responsedvpevple00mill_page_004	Anonyme_response-peuple_1589_eschato-0019	24	12	6	personne	MainZone-Continued NumberingZone
+responsedvpevple00mill_page_006	Anonyme_response-peuple_1589_eschato-0019	24	13	10	personne	MainZone-Continued NumberingZone
+responsedvroyavx00henr_page_003	HenriIII_responce-presentees_1588_ustc-11597	22	3	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+responsevneepist00buri_page_048	Burin_response-epistre_1574_eschato-0168	8	0	0	partiel	MainZone-Continued MainZone-Dateline NumberingZone
+responsevnelettr00pill_page_005	Anonyme_response-envoyee_1592_ustc-3997	25	4	3	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+responsevnelettr00unse_page_009	Anonyme_response-escrite_1567_eschato-0043	26	5	5	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+signesprodigieux00nyve_page_017	Anonyme_signes_1565_eschato-0037	20	9	7	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+signesprodigieux00nyve_page_018	Anonyme_signes_1565_eschato-0037	18	10	8	partiel	MainZone-DropCapital MainZone-Head MainZone-PStyled MainZone-Signed MarginTextZone-ManuscriptAddendum
+sommairediscours00unse_page_013	Anonyme_sommaire-veut_1568_eschato-0048	25	11	10	partiel	MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum QuireMarksZone
+sommairediscours00unse_page_014	Anonyme_sommaire-veut_1568_eschato-0048	24	12	12	partiel	MainZone-Continued
+sonnetscontrelal00unse_page_011	Anonyme_sonnets_1594_eschato-0101	9	8	8	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+sonnetscontrelal00unse_page_013	Anonyme_sonnets_1594_eschato-0101	20	5	5	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MarginTextZone-ManuscriptAddendum QuireMarksZone
+sonnetscontrelal00unse_page_017	Anonyme_sonnets_1594_eschato-0101	15	4	4	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg
+sonnetscontrelal00unse_page_020	Anonyme_sonnets_1594_eschato-0101	16	6	5	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg
+sonnetscontrelal00unse_page_023	Anonyme_sonnets_1594_eschato-0101	17	5	5	partiel	GraphicZone-Decoration MainZone-Head MainZone-Lg
+traductiondvne00pibr_page_009	Pibrac_traduction_1573_eschato-0055	28	5	4	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-P MarginTextZone-ManuscriptAddendum NumberingZone QuireMarksZone
+trahisondescouue00joui_page_001	Anonyme_trahison_1589_ustc-10934	18	6	3	partiel	MarginTextZone-ManuscriptAddendum StampZone TitlePageZone
+trahisondescouue00joui_page_002	Anonyme_trahison_1589_ustc-10934	13	8	2	partiel	GraphicZone-Decoration MainZone-DropCapital MainZone-Head MainZone-Lg MarginTextZone-ManuscriptAddendum
+trompetteportant00unse_page_011	Anonyme_trompette_1594_eschato-0115	24	6	6	partiel	MainZone-DropCapital MainZone-Head MainZone-Lg QuireMarksZone StampZone
+trompetteportant00unse_page_014	Anonyme_trompette_1594_eschato-0115	22	7	7	partiel	MainZone-Lg
+trompetteportant00unse_page_016	Anonyme_trompette_1594_eschato-0115	27	7	5	partiel	MainZone-DropCapital MainZone-Head MainZone-Lg MainZone-PStyled

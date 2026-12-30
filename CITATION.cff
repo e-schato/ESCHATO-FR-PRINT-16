@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: dataset
+title: "ESCHATO-FR-PRINT-16 : libelles français du XVIe siècle, OCR et mise en page"
+message: "Si vous utilisez ces données, merci de les citer ainsi."
+authors:
+  - family-names: Gabay
+    given-names: Simon
+    orcid: https://orcid.org/0000-0001-9094-4475
+  - family-names: Comensoli Antonini
+    given-names: Lorenzo
+    orcid: https://orcid.org/0000-0003-1602-4042
+url: "https://github.com/e-schato/ESCHATO-FR-PRINT-16"
+license: CC-BY-4.0
