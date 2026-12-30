@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>sonnetscontrelal00unse_page_011.jpg</fileName>
+      <fileIdentifier>https://iiif.archive.org/image/iiif/3/sonnetscontrelal00unse%2Fsonnetscontrelal00unse_jp2.zip%2Fsonnetscontrelal00unse_jp2%2Fsonnetscontrelal00unse_0011.jp2/full/max/0/default.jpg</fileIdentifier>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="MarginTextZone-ManuscriptAddendum" DESCRIPTION="block type MarginTextZone-ManuscriptAddendum"/><OtherTag ID="BT2" LABEL="TitlePageZone" DESCRIPTION="block type TitlePageZone"/>
+    <OtherTag ID="BT3" LABEL="StampZone" DESCRIPTION="block type StampZone"/><OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="2702" HEIGHT="4530" PHYSICAL_IMG_NR="1" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2702" HEIGHT="4530">
+        <TextBlock HPOS="119" VPOS="1032" WIDTH="1983" HEIGHT="2037" ID="eSc_textblock_1a4f1137" TAGREFS="BT2">
+          <TextLine ID="eSc_line_7665267d" TAGREFS="LT1" BASELINE="535 1213 1854 1213" HPOS="535" VPOS="1038" WIDTH="1319" HEIGHT="205">
+            <Shape><Polygon POINTS="535 1038 1854 1038 1854 1243 535 1243"/></Shape>
+            <String CONTENT="SONNETS" HPOS="535" VPOS="1038" WIDTH="1319" HEIGHT="205" WC="0.9963"/>
+          </TextLine>
+          <TextLine ID="eSc_line_71b3db5b" TAGREFS="LT1" BASELINE="135 1780 2094 1780" HPOS="135" VPOS="1513" WIDTH="1959" HEIGHT="365">
+            <Shape><Polygon POINTS="135 1513 2094 1513 2094 1878 135 1878"/></Shape>
+            <String CONTENT="Contre la Ligue," HPOS="135" VPOS="1513" WIDTH="1959" HEIGHT="365"/>
+          </TextLine>
+          <TextLine ID="eSc_line_8b5eb710" TAGREFS="LT1" BASELINE="951 2278 1270 2278" HPOS="951" VPOS="2032" WIDTH="319" HEIGHT="276">
+            <Shape><Polygon POINTS="951 2032 1270 2032 1270 2308 951 2308"/></Shape>
+            <String CONTENT="du" HPOS="951" VPOS="2032" WIDTH="319" HEIGHT="276"/>
+          </TextLine>
+          <TextLine ID="eSc_line_8d02ec27" TAGREFS="LT1" BASELINE="124 2684 2015 2684" HPOS="124" VPOS="2426" WIDTH="1891" HEIGHT="292">
+            <Shape><Polygon POINTS="124 2426 2015 2426 2015 2718 124 2718"/></Shape>
+            <String CONTENT="Mois de Feurier" HPOS="124" VPOS="2426" WIDTH="1891" HEIGHT="292"/>
+          </TextLine>
+          <TextLine ID="eSc_line_dd831c42" TAGREFS="LT1" BASELINE="746 3007 1413 3007" HPOS="746" VPOS="2891" WIDTH="667" HEIGHT="173">
+            <Shape><Polygon POINTS="746 2891 1413 2891 1413 3064 746 3064"/></Shape>
+            <String CONTENT="1594." HPOS="746" VPOS="2891" WIDTH="667" HEIGHT="173"/>
+          </TextLine>
+          </TextBlock>
+        <TextBlock ID="eschato_bloc_r011n2" TAGREFS="BT1" HPOS="1462" VPOS="2913" WIDTH="124" HEIGHT="130"><TextLine ID="eSc_line_ba901f52" TAGREFS="LT1" BASELINE="1467 3003 1580 3003" HPOS="1467" VPOS="2918" WIDTH="113" HEIGHT="119">
+            <Shape><Polygon POINTS="1467 2918 1580 2918 1580 3037 1467 3037"/></Shape>
+            <String CONTENT="4." HPOS="1467" VPOS="2918" WIDTH="113" HEIGHT="119"/>
+          </TextLine>
+        </TextBlock><TextBlock ID="eschato_bloc_r011n1" TAGREFS="BT3" HPOS="843" VPOS="3350" WIDTH="513" HEIGHT="162"><TextLine ID="eSc_line_9603f7c4" TAGREFS="LT1" BASELINE="848 3422 1351 3422" HPOS="848" VPOS="3356" WIDTH="503" HEIGHT="81">
+            <Shape><Polygon POINTS="848 3356 1351 3356 1351 3437 848 3437"/></Shape>
+            <String CONTENT="THE NEWBERRY" HPOS="848" VPOS="3356" WIDTH="503" HEIGHT="81"/>
+          </TextLine>
+          <TextLine ID="eSc_line_72ca02be" TAGREFS="LT1" BASELINE="951 3496 1248 3496" HPOS="951" VPOS="3434" WIDTH="297" HEIGHT="73">
+            <Shape><Polygon POINTS="951 3434 1248 3434 1248 3507 951 3507"/></Shape>
+            <String CONTENT="LIBRARY" HPOS="951" VPOS="3434" WIDTH="297" HEIGHT="73"/>
+          </TextLine>
+          </TextBlock><TextBlock HPOS="1343" VPOS="3977" WIDTH="113" HEIGHT="151" ID="eSc_textblock_705f7917" TAGREFS="BT1">
+          <TextLine ID="eSc_line_25c00a19" TAGREFS="LT1" BASELINE="1348 4087 1451 4087" HPOS="1348" VPOS="3983" WIDTH="103" HEIGHT="141">
+            <Shape><Polygon POINTS="1348 3983 1451 3983 1451 4124 1348 4124"/></Shape>
+            <String CONTENT="S." HPOS="1348" VPOS="3983" WIDTH="103" HEIGHT="141"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>
