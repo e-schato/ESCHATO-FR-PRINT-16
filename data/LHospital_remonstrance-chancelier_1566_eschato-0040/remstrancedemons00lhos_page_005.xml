@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>remstrancedemons00lhos_page_005.jpg</fileName>
+      <fileIdentifier>https://iiif.archive.org/image/iiif/3/remstrancedemons00lhos%2Fremstrancedemons00lhos_jp2.zip%2Fremstrancedemons00lhos_jp2%2Fremstrancedemons00lhos_0005.jp2/full/max/0/default.jpg</fileIdentifier>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="MainZone-DropCapital" DESCRIPTION="block type MainZone-DropCapital"/><OtherTag ID="BT2" LABEL="TitlePageZone" DESCRIPTION="block type TitlePageZone"/>
+    <OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="2295" HEIGHT="3695" PHYSICAL_IMG_NR="1" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2295" HEIGHT="3695">
+        <TextBlock HPOS="106" VPOS="409" WIDTH="1602" HEIGHT="2625" ID="eSc_textblock_03eacce4" TAGREFS="BT2">
+          <TextLine ID="eSc_line_ff99fc2e" TAGREFS="LT1" BASELINE="420 612 1627 612" HPOS="420" VPOS="409" WIDTH="1207" HEIGHT="211">
+            <Shape><Polygon POINTS="420 409 1627 409 1627 620 420 620"/></Shape>
+            <String CONTENT="Remõſtrance" HPOS="420" VPOS="409" WIDTH="1207" HEIGHT="211"/>
+          </TextLine>
+          <TextLine ID="eSc_line_fe6cf483" TAGREFS="LT1" BASELINE="232 890 1561 890" HPOS="232" VPOS="693" WIDTH="1329" HEIGHT="228">
+            <Shape><Polygon POINTS="232 693 1561 693 1561 921 232 921"/></Shape>
+            <String CONTENT="de monſieur le" HPOS="232" VPOS="693" WIDTH="1329" HEIGHT="228"/>
+          </TextLine>
+          <TextLine ID="eSc_line_a8d2ea5d" TAGREFS="LT1" BASELINE="332 1180 1415 1180" HPOS="332" VPOS="982" WIDTH="1083" HEIGHT="233">
+            <Shape><Polygon POINTS="332 982 1415 982 1415 1215 332 1215"/></Shape>
+            <String CONTENT="Chancelier," HPOS="332" VPOS="982" WIDTH="1083" HEIGHT="233" WC="0.9983"/>
+          </TextLine>
+          <TextLine ID="eSc_line_84032304" TAGREFS="LT1" BASELINE="142 1692 1643 1692" HPOS="142" VPOS="1487" WIDTH="1501" HEIGHT="220">
+            <Shape><Polygon POINTS="142 1487 1643 1487 1643 1707 142 1707"/></Shape>
+            <String CONTENT="Faite en l'aſſem¬" HPOS="142" VPOS="1487" WIDTH="1501" HEIGHT="220"/>
+          </TextLine>
+          <TextLine ID="eSc_line_cbce36cd" TAGREFS="LT1" BASELINE="295 1974 1651 1974" HPOS="295" VPOS="1781" WIDTH="1356" HEIGHT="226">
+            <Shape><Polygon POINTS="295 1781 1651 1781 1651 2007 295 2007"/></Shape>
+            <String CONTENT="blée tenuë à" HPOS="295" VPOS="1781" WIDTH="1356" HEIGHT="226"/>
+          </TextLine>
+          <TextLine ID="eSc_line_1875c98b" TAGREFS="LT1" BASELINE="302 2268 1651 2262" HPOS="299" VPOS="2079" WIDTH="1352" HEIGHT="220">
+            <Shape><Polygon POINTS="302 2268 302 2280 328 2295 330 2295 332 2295 334 2295 336 2295 336 2292 355 2278 528 2278 552 2299 554 2299 556 2299 558 2299 560 2299 599 2278 747 2288 749 2288 751 2288 754 2288 772 2276 828 2286 830 2286 920 2276 967 2297 969 2297 971 2297 1033 2284 1064 2295 1066 2295 1068 2295 1070 2295 1072 2295 1090 2282 1109 2295 1111 2295 1113 2295 1115 2297 1234 2297 1234 2295 1319 2276 1331 2286 1333 2286 1335 2286 1337 2286 1382 2278 1401 2292 1401 2295 1403 2295 1405 2295 1407 2295 1526 2292 1528 2292 1530 2292 1545 2280 1573 2295 1575 2295 1577 2295 1649 2292 1651 2262 1649 2155 1575 2128 1573 2128 1571 2128 1530 2136 1489 2126 1487 2126 1485 2126 1483 2126 1481 2126 1395 2188 1144 2188 1072 2130 1070 2130 1068 2130 1066 2130 1064 2130 1000 2147 926 2132 924 2132 860 2145 782 2128 780 2128 778 2128 727 2143 692 2114 692 2112 690 2112 688 2112 647 2108 610 2079 608 2079 606 2079 604 2079 299 2079 302 2268"/></Shape>
+            <String CONTENT="Moulins, au" HPOS="299" VPOS="2079" WIDTH="1352" HEIGHT="220" WC="0.9997"/>
+          </TextLine>
+          <TextLine ID="eSc_line_b291f808" TAGREFS="LT1" BASELINE="294 2559 1643 2559" HPOS="294" VPOS="2357" WIDTH="1349" HEIGHT="252">
+            <Shape><Polygon POINTS="294 2357 1643 2357 1643 2609 294 2609"/></Shape>
+            <String CONTENT="mois de Iãuier," HPOS="294" VPOS="2357" WIDTH="1349" HEIGHT="252"/>
+          </TextLine>
+          <TextLine ID="eSc_line_315e575d" TAGREFS="LT1" BASELINE="324 2838 897 2838" HPOS="324" VPOS="2693" WIDTH="573" HEIGHT="195">
+            <Shape><Polygon POINTS="895 2707 852 2693 850 2693 848 2693 846 2693 801 2703 655 2693 653 2693 651 2693 649 2693 589 2732 528 2732 499 2713 497 2713 495 2713 493 2713 491 2713 488 2713 464 2732 392 2732 326 2695 324 2838 324 2863 431 2861 460 2886 462 2886 464 2886 466 2888 560 2888 560 2886 562 2886 565 2886 565 2884 581 2869 612 2880 614 2880 616 2880 618 2880 620 2880 645 2861 710 2861 760 2886 762 2886 764 2886 766 2886 768 2886 768 2884 782 2871 813 2886 815 2886 817 2886 897 2882 897 2838 897 2719 895 2707"/></Shape>
+            <String CONTENT="1566." HPOS="324" VPOS="2693" WIDTH="573" HEIGHT="195" WC="0.9187"/>
+          </TextLine>
+        </TextBlock>
+        </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

@@ -1,0 +1,903 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mets xmlns="http://www.loc.gov/METS/" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <fileSec>
+    <fileGrp USE="image">
+      <file ID="image1">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_007.jpg"/>
+      </file>
+      <file ID="image2">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_010.jpg"/>
+      </file>
+      <file ID="image3">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_011.jpg"/>
+      </file>
+      <file ID="image4">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_012.jpg"/>
+      </file>
+      <file ID="image5">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_013.jpg"/>
+      </file>
+      <file ID="image6">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_014.jpg"/>
+      </file>
+      <file ID="image7">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_017.jpg"/>
+      </file>
+      <file ID="image8">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_018.jpg"/>
+      </file>
+      <file ID="image9">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_019.jpg"/>
+      </file>
+      <file ID="image10">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_020.jpg"/>
+      </file>
+      <file ID="image11">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_021.jpg"/>
+      </file>
+      <file ID="image12">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_022.jpg"/>
+      </file>
+      <file ID="image13">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_023.jpg"/>
+      </file>
+      <file ID="image14">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_024.jpg"/>
+      </file>
+      <file ID="image15">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_025.jpg"/>
+      </file>
+      <file ID="image16">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_026.jpg"/>
+      </file>
+      <file ID="image17">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_027.jpg"/>
+      </file>
+      <file ID="image18">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_028.jpg"/>
+      </file>
+      <file ID="image19">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_029.jpg"/>
+      </file>
+      <file ID="image20">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_030.jpg"/>
+      </file>
+      <file ID="image21">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_031.jpg"/>
+      </file>
+      <file ID="image22">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_032.jpg"/>
+      </file>
+      <file ID="image23">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_033.jpg"/>
+      </file>
+      <file ID="image24">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_034.jpg"/>
+      </file>
+      <file ID="image25">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_035.jpg"/>
+      </file>
+      <file ID="image26">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_036.jpg"/>
+      </file>
+      <file ID="image27">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_037.jpg"/>
+      </file>
+      <file ID="image28">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_038.jpg"/>
+      </file>
+      <file ID="image29">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_039.jpg"/>
+      </file>
+      <file ID="image30">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_040.jpg"/>
+      </file>
+      <file ID="image31">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_042.jpg"/>
+      </file>
+      <file ID="image32">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_044.jpg"/>
+      </file>
+      <file ID="image33">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_045.jpg"/>
+      </file>
+      <file ID="image34">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_046.jpg"/>
+      </file>
+      <file ID="image35">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_047.jpg"/>
+      </file>
+      <file ID="image36">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_049.jpg"/>
+      </file>
+      <file ID="image37">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_050.jpg"/>
+      </file>
+      <file ID="image38">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_051.jpg"/>
+      </file>
+      <file ID="image39">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_052.jpg"/>
+      </file>
+      <file ID="image40">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_053.jpg"/>
+      </file>
+      <file ID="image41">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_054.jpg"/>
+      </file>
+      <file ID="image42">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_055.jpg"/>
+      </file>
+      <file ID="image43">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_056.jpg"/>
+      </file>
+      <file ID="image44">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_058.jpg"/>
+      </file>
+      <file ID="image45">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_059.jpg"/>
+      </file>
+      <file ID="image46">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_060.jpg"/>
+      </file>
+      <file ID="image47">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_062.jpg"/>
+      </file>
+      <file ID="image48">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_063.jpg"/>
+      </file>
+      <file ID="image49">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_064.jpg"/>
+      </file>
+      <file ID="image50">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_065.jpg"/>
+      </file>
+      <file ID="image51">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_066.jpg"/>
+      </file>
+      <file ID="image52">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_067.jpg"/>
+      </file>
+      <file ID="image53">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_068.jpg"/>
+      </file>
+      <file ID="image54">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_069.jpg"/>
+      </file>
+      <file ID="image55">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_070.jpg"/>
+      </file>
+      <file ID="image56">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_072.jpg"/>
+      </file>
+      <file ID="image57">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_073.jpg"/>
+      </file>
+      <file ID="image58">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_074.jpg"/>
+      </file>
+      <file ID="image59">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_075.jpg"/>
+      </file>
+      <file ID="image60">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_076.jpg"/>
+      </file>
+      <file ID="image61">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_077.jpg"/>
+      </file>
+      <file ID="image62">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_078.jpg"/>
+      </file>
+      <file ID="image63">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_079.jpg"/>
+      </file>
+      <file ID="image64">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_080.jpg"/>
+      </file>
+      <file ID="image65">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_081.jpg"/>
+      </file>
+      <file ID="image66">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_083.jpg"/>
+      </file>
+      <file ID="image67">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_084.jpg"/>
+      </file>
+      <file ID="image68">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_085.jpg"/>
+      </file>
+      <file ID="image69">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_086.jpg"/>
+      </file>
+      <file ID="image70">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_087.jpg"/>
+      </file>
+      <file ID="image71">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_089.jpg"/>
+      </file>
+      <file ID="image72">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_090.jpg"/>
+      </file>
+      <file ID="image73">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_091.jpg"/>
+      </file>
+      <file ID="image74">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_092.jpg"/>
+      </file>
+      <file ID="image75">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_093.jpg"/>
+      </file>
+      <file ID="image76">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_094.jpg"/>
+      </file>
+      <file ID="image77">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_095.jpg"/>
+      </file>
+      <file ID="image78">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_096.jpg"/>
+      </file>
+      <file ID="image79">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_097.jpg"/>
+      </file>
+      <file ID="image80">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_098.jpg"/>
+      </file>
+      <file ID="image81">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_099.jpg"/>
+      </file>
+      <file ID="image82">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_100.jpg"/>
+      </file>
+      <file ID="image83">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_101.jpg"/>
+      </file>
+      <file ID="image84">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_102.jpg"/>
+      </file>
+      <file ID="image85">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_103.jpg"/>
+      </file>
+      <file ID="image86">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_104.jpg"/>
+      </file>
+      <file ID="image87">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_105.jpg"/>
+      </file>
+      <file ID="image88">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_106.jpg"/>
+      </file>
+      <file ID="image89">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_108.jpg"/>
+      </file>
+    </fileGrp>
+    <fileGrp USE="export">
+      <file ID="export1">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_007.xml"/>
+      </file>
+      <file ID="export2">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_010.xml"/>
+      </file>
+      <file ID="export3">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_011.xml"/>
+      </file>
+      <file ID="export4">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_012.xml"/>
+      </file>
+      <file ID="export5">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_013.xml"/>
+      </file>
+      <file ID="export6">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_014.xml"/>
+      </file>
+      <file ID="export7">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_017.xml"/>
+      </file>
+      <file ID="export8">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_018.xml"/>
+      </file>
+      <file ID="export9">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_019.xml"/>
+      </file>
+      <file ID="export10">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_020.xml"/>
+      </file>
+      <file ID="export11">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_021.xml"/>
+      </file>
+      <file ID="export12">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_022.xml"/>
+      </file>
+      <file ID="export13">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_023.xml"/>
+      </file>
+      <file ID="export14">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_024.xml"/>
+      </file>
+      <file ID="export15">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_025.xml"/>
+      </file>
+      <file ID="export16">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_026.xml"/>
+      </file>
+      <file ID="export17">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_027.xml"/>
+      </file>
+      <file ID="export18">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_028.xml"/>
+      </file>
+      <file ID="export19">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_029.xml"/>
+      </file>
+      <file ID="export20">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_030.xml"/>
+      </file>
+      <file ID="export21">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_031.xml"/>
+      </file>
+      <file ID="export22">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_032.xml"/>
+      </file>
+      <file ID="export23">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_033.xml"/>
+      </file>
+      <file ID="export24">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_034.xml"/>
+      </file>
+      <file ID="export25">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_035.xml"/>
+      </file>
+      <file ID="export26">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_036.xml"/>
+      </file>
+      <file ID="export27">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_037.xml"/>
+      </file>
+      <file ID="export28">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_038.xml"/>
+      </file>
+      <file ID="export29">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_039.xml"/>
+      </file>
+      <file ID="export30">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_040.xml"/>
+      </file>
+      <file ID="export31">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_042.xml"/>
+      </file>
+      <file ID="export32">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_044.xml"/>
+      </file>
+      <file ID="export33">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_045.xml"/>
+      </file>
+      <file ID="export34">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_046.xml"/>
+      </file>
+      <file ID="export35">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_047.xml"/>
+      </file>
+      <file ID="export36">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_049.xml"/>
+      </file>
+      <file ID="export37">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_050.xml"/>
+      </file>
+      <file ID="export38">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_051.xml"/>
+      </file>
+      <file ID="export39">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_052.xml"/>
+      </file>
+      <file ID="export40">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_053.xml"/>
+      </file>
+      <file ID="export41">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_054.xml"/>
+      </file>
+      <file ID="export42">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_055.xml"/>
+      </file>
+      <file ID="export43">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_056.xml"/>
+      </file>
+      <file ID="export44">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_058.xml"/>
+      </file>
+      <file ID="export45">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_059.xml"/>
+      </file>
+      <file ID="export46">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_060.xml"/>
+      </file>
+      <file ID="export47">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_062.xml"/>
+      </file>
+      <file ID="export48">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_063.xml"/>
+      </file>
+      <file ID="export49">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_064.xml"/>
+      </file>
+      <file ID="export50">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_065.xml"/>
+      </file>
+      <file ID="export51">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_066.xml"/>
+      </file>
+      <file ID="export52">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_067.xml"/>
+      </file>
+      <file ID="export53">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_068.xml"/>
+      </file>
+      <file ID="export54">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_069.xml"/>
+      </file>
+      <file ID="export55">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_070.xml"/>
+      </file>
+      <file ID="export56">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_072.xml"/>
+      </file>
+      <file ID="export57">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_073.xml"/>
+      </file>
+      <file ID="export58">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_074.xml"/>
+      </file>
+      <file ID="export59">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_075.xml"/>
+      </file>
+      <file ID="export60">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_076.xml"/>
+      </file>
+      <file ID="export61">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_077.xml"/>
+      </file>
+      <file ID="export62">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_078.xml"/>
+      </file>
+      <file ID="export63">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_079.xml"/>
+      </file>
+      <file ID="export64">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_080.xml"/>
+      </file>
+      <file ID="export65">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_081.xml"/>
+      </file>
+      <file ID="export66">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_083.xml"/>
+      </file>
+      <file ID="export67">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_084.xml"/>
+      </file>
+      <file ID="export68">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_085.xml"/>
+      </file>
+      <file ID="export69">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_086.xml"/>
+      </file>
+      <file ID="export70">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_087.xml"/>
+      </file>
+      <file ID="export71">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_089.xml"/>
+      </file>
+      <file ID="export72">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_090.xml"/>
+      </file>
+      <file ID="export73">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_091.xml"/>
+      </file>
+      <file ID="export74">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_092.xml"/>
+      </file>
+      <file ID="export75">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_093.xml"/>
+      </file>
+      <file ID="export76">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_094.xml"/>
+      </file>
+      <file ID="export77">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_095.xml"/>
+      </file>
+      <file ID="export78">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_096.xml"/>
+      </file>
+      <file ID="export79">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_097.xml"/>
+      </file>
+      <file ID="export80">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_098.xml"/>
+      </file>
+      <file ID="export81">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_099.xml"/>
+      </file>
+      <file ID="export82">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_100.xml"/>
+      </file>
+      <file ID="export83">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_101.xml"/>
+      </file>
+      <file ID="export84">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_102.xml"/>
+      </file>
+      <file ID="export85">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_103.xml"/>
+      </file>
+      <file ID="export86">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_104.xml"/>
+      </file>
+      <file ID="export87">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_105.xml"/>
+      </file>
+      <file ID="export88">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_106.xml"/>
+      </file>
+      <file ID="export89">
+        <FLocat LOCTYPE="URL" xlink:href="histoireampleett00lach_page_108.xml"/>
+      </file>
+    </fileGrp>
+  </fileSec>
+  <structMap TYPE="physical">
+    <div TYPE="document">
+      <div TYPE="page">
+        <fptr FILEID="image1"/>
+        <fptr FILEID="export1"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image2"/>
+        <fptr FILEID="export2"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image3"/>
+        <fptr FILEID="export3"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image4"/>
+        <fptr FILEID="export4"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image5"/>
+        <fptr FILEID="export5"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image6"/>
+        <fptr FILEID="export6"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image7"/>
+        <fptr FILEID="export7"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image8"/>
+        <fptr FILEID="export8"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image9"/>
+        <fptr FILEID="export9"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image10"/>
+        <fptr FILEID="export10"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image11"/>
+        <fptr FILEID="export11"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image12"/>
+        <fptr FILEID="export12"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image13"/>
+        <fptr FILEID="export13"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image14"/>
+        <fptr FILEID="export14"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image15"/>
+        <fptr FILEID="export15"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image16"/>
+        <fptr FILEID="export16"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image17"/>
+        <fptr FILEID="export17"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image18"/>
+        <fptr FILEID="export18"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image19"/>
+        <fptr FILEID="export19"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image20"/>
+        <fptr FILEID="export20"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image21"/>
+        <fptr FILEID="export21"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image22"/>
+        <fptr FILEID="export22"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image23"/>
+        <fptr FILEID="export23"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image24"/>
+        <fptr FILEID="export24"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image25"/>
+        <fptr FILEID="export25"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image26"/>
+        <fptr FILEID="export26"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image27"/>
+        <fptr FILEID="export27"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image28"/>
+        <fptr FILEID="export28"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image29"/>
+        <fptr FILEID="export29"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image30"/>
+        <fptr FILEID="export30"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image31"/>
+        <fptr FILEID="export31"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image32"/>
+        <fptr FILEID="export32"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image33"/>
+        <fptr FILEID="export33"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image34"/>
+        <fptr FILEID="export34"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image35"/>
+        <fptr FILEID="export35"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image36"/>
+        <fptr FILEID="export36"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image37"/>
+        <fptr FILEID="export37"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image38"/>
+        <fptr FILEID="export38"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image39"/>
+        <fptr FILEID="export39"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image40"/>
+        <fptr FILEID="export40"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image41"/>
+        <fptr FILEID="export41"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image42"/>
+        <fptr FILEID="export42"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image43"/>
+        <fptr FILEID="export43"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image44"/>
+        <fptr FILEID="export44"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image45"/>
+        <fptr FILEID="export45"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image46"/>
+        <fptr FILEID="export46"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image47"/>
+        <fptr FILEID="export47"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image48"/>
+        <fptr FILEID="export48"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image49"/>
+        <fptr FILEID="export49"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image50"/>
+        <fptr FILEID="export50"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image51"/>
+        <fptr FILEID="export51"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image52"/>
+        <fptr FILEID="export52"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image53"/>
+        <fptr FILEID="export53"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image54"/>
+        <fptr FILEID="export54"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image55"/>
+        <fptr FILEID="export55"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image56"/>
+        <fptr FILEID="export56"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image57"/>
+        <fptr FILEID="export57"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image58"/>
+        <fptr FILEID="export58"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image59"/>
+        <fptr FILEID="export59"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image60"/>
+        <fptr FILEID="export60"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image61"/>
+        <fptr FILEID="export61"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image62"/>
+        <fptr FILEID="export62"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image63"/>
+        <fptr FILEID="export63"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image64"/>
+        <fptr FILEID="export64"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image65"/>
+        <fptr FILEID="export65"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image66"/>
+        <fptr FILEID="export66"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image67"/>
+        <fptr FILEID="export67"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image68"/>
+        <fptr FILEID="export68"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image69"/>
+        <fptr FILEID="export69"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image70"/>
+        <fptr FILEID="export70"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image71"/>
+        <fptr FILEID="export71"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image72"/>
+        <fptr FILEID="export72"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image73"/>
+        <fptr FILEID="export73"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image74"/>
+        <fptr FILEID="export74"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image75"/>
+        <fptr FILEID="export75"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image76"/>
+        <fptr FILEID="export76"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image77"/>
+        <fptr FILEID="export77"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image78"/>
+        <fptr FILEID="export78"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image79"/>
+        <fptr FILEID="export79"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image80"/>
+        <fptr FILEID="export80"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image81"/>
+        <fptr FILEID="export81"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image82"/>
+        <fptr FILEID="export82"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image83"/>
+        <fptr FILEID="export83"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image84"/>
+        <fptr FILEID="export84"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image85"/>
+        <fptr FILEID="export85"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image86"/>
+        <fptr FILEID="export86"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image87"/>
+        <fptr FILEID="export87"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image88"/>
+        <fptr FILEID="export88"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image89"/>
+        <fptr FILEID="export89"/>
+      </div>
+    </div>
+  </structMap>
+</mets>
