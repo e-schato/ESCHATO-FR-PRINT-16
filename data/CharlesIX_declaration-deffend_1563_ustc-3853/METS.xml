@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mets xmlns="http://www.loc.gov/METS/" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <fileSec>
+    <fileGrp USE="image">
+      <file ID="image1">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_001.jpg"/>
+      </file>
+      <file ID="image2">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_003.jpg"/>
+      </file>
+      <file ID="image3">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_004.jpg"/>
+      </file>
+      <file ID="image4">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_005.jpg"/>
+      </file>
+      <file ID="image5">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_006.jpg"/>
+      </file>
+    </fileGrp>
+    <fileGrp USE="export">
+      <file ID="export1">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_001.xml"/>
+      </file>
+      <file ID="export2">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_003.xml"/>
+      </file>
+      <file ID="export3">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_004.xml"/>
+      </file>
+      <file ID="export4">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_005.xml"/>
+      </file>
+      <file ID="export5">
+        <FLocat LOCTYPE="URL" xlink:href="declarationduroy00fran_1_page_006.xml"/>
+      </file>
+    </fileGrp>
+  </fileSec>
+  <structMap TYPE="physical">
+    <div TYPE="document">
+      <div TYPE="page">
+        <fptr FILEID="image1"/>
+        <fptr FILEID="export1"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image2"/>
+        <fptr FILEID="export2"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image3"/>
+        <fptr FILEID="export3"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image4"/>
+        <fptr FILEID="export4"/>
+      </div>
+      <div TYPE="page">
+        <fptr FILEID="image5"/>
+        <fptr FILEID="export5"/>
+      </div>
+    </div>
+  </structMap>
+</mets>

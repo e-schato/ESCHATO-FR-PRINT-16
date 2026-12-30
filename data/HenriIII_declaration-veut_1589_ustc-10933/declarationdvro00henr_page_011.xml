@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>declarationdvro00henr_page_011.jpg</fileName>
+      <fileIdentifier>https://iiif.archive.org/image/iiif/3/declarationdvro00henr%2Fdeclarationdvro00henr_jp2.zip%2Fdeclarationdvro00henr_jp2%2Fdeclarationdvro00henr_0011.jp2/full/max/0/default.jpg</fileIdentifier>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="MainZone-Lg" DESCRIPTION="block type MainZone-Lg"/><OtherTag ID="BT2" LABEL="NumberingZone" DESCRIPTION="block type NumberingZone"/>
+    <OtherTag ID="BT3" LABEL="MainZone-PStyled" DESCRIPTION="block type MainZone-PStyled"/><OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="2473" HEIGHT="3818" PHYSICAL_IMG_NR="1" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2473" HEIGHT="3818">
+        <TextBlock HPOS="645" VPOS="428" WIDTH="65" HEIGHT="50" ID="eSc_textblock_570d0562" TAGREFS="BT2">
+          <TextLine ID="eSc_line_1ffc7634" TAGREFS="LT1" BASELINE="632 464 721 468" HPOS="630" VPOS="424" WIDTH="91" HEIGHT="68">
+            <Shape><Polygon POINTS="696 424 687 424 675 424 653 424 638 441 632 464 630 481 717 492 721 468 715 443 696 424"/></Shape>
+            <String CONTENT="11" HPOS="630" VPOS="424" WIDTH="91" HEIGHT="68" WC="0.9996"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="33" VPOS="494" WIDTH="1264" HEIGHT="255" ID="eSc_textblock_94217919" TAGREFS="BT3">
+          <TextLine ID="eSc_line_5d6e5963" TAGREFS="LT1" BASELINE="142 581 1307 602" HPOS="140" VPOS="496" WIDTH="1167" HEIGHT="148">
+            <Shape><Polygon POINTS="1286 600 1265 598 1243 598 1231 551 1142 532 1125 519 1118 519 1097 519 1076 519 1057 517 1006 532 989 523 987 523 984 523 982 523 980 523 959 540 927 513 927 513 906 513 885 513 863 513 842 511 821 511 815 511 779 530 719 504 717 504 715 504 713 504 609 540 566 506 566 506 545 504 524 504 511 502 488 509 479 502 460 502 439 500 418 500 396 500 375 498 367 498 335 511 312 496 312 496 290 496 288 496 269 515 246 502 244 502 241 502 239 502 237 502 237 504 214 526 152 532 142 576 142 581 140 608 163 621 165 621 167 621 169 621 216 596 271 625 273 625 275 625 278 625 350 598 537 600 585 634 588 634 590 634 662 636 664 636 666 636 668 636 721 604 772 606 804 636 804 638 806 638 808 638 957 642 959 644 1025 644 1025 642 1027 642 1063 623 1103 636 1105 636 1108 636 1110 636 1176 617 1229 632 1231 632 1233 632 1235 632 1305 613 1307 602 1303 600 1286 600"/></Shape>
+            <String CONTENT="Et ſeellé du grand ſceau de cire" HPOS="140" VPOS="496" WIDTH="1167" HEIGHT="148"/>
+          </TextLine>
+          <TextLine ID="eSc_line_d4e3b959" TAGREFS="LT1" BASELINE="23 695 808 704 859 712" HPOS="21" VPOS="593" WIDTH="838" HEIGHT="153">
+            <Shape><Polygon POINTS="849 710 836 640 704 640 672 619 670 619 668 619 666 619 664 619 628 629 543 598 541 598 413 596 411 596 409 596 379 608 297 593 295 593 292 593 290 593 271 606 106 604 104 604 101 604 99 604 61 632 40 632 25 680 23 695 21 710 110 714 161 740 163 740 165 742 248 742 248 740 250 740 252 740 297 714 379 714 403 736 405 736 407 736 409 736 511 725 528 740 528 742 530 742 532 742 534 742 537 742 539 742 566 723 604 744 607 744 672 746 675 746 677 746 706 733 742 742 745 742 747 742 749 742 751 742 776 725 857 725 859 712 853 687 849 710"/></Shape>
+            <String CONTENT="iaune ſur double queuë." HPOS="21" VPOS="593" WIDTH="838" HEIGHT="153" WC="0.9987"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>
