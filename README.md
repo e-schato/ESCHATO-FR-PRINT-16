@@ -5,9 +5,10 @@
 ![caractères](badges/characters.svg) ![zones](badges/regions.svg) ![lignes](badges/lines.svg) ![fichiers](badges/files.svg)
 
 Pages de libelles français du XVIᵉ siècle, avec leurs zones, leurs lignes et leur transcription, issues du projet
-[e-schato](https://e-schato.github.io) (eschatologie et présence de l'Apocalypse dans les textes du XVIᵉ siècle). Elles servent
-à entraîner ou à évaluer des outils de mise en page et de transcription. Les éditions elles-mêmes sont dans un autre dépôt,
-[corpus-libelles](https://github.com/e-schato/corpus-libelles).
+[e-Schato: Eschatologie dans les textes du XVIe siècle](https://e-schato.github.io). Elles servent à entraîner ou à évaluer des
+outils de mise en page et de transcription. Les éditions elles-mêmes sont dans un autre dépôt,
+[corpus-libelles](https://github.com/e-schato/corpus-libelles) ; les données de normalisation dans
+[ESCHATO-FR-NORM-16](https://github.com/e-schato/ESCHATO-FR-NORM-16).
 
 <!-- comptes -->
 | Contrôle | Pages | Livres | Lignes | dont tranchées par une personne |
