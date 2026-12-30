@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>lescruautezsangu00unse_page_004.jpg</fileName>
+      <fileIdentifier>https://iiif.archive.org/image/iiif/3/lescruautezsangu00unse%2Flescruautezsangu00unse_jp2.zip%2Flescruautezsangu00unse_jp2%2Flescruautezsangu00unse_0004.jp2/full/max/0/default.jpg</fileIdentifier>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="TitlePageZone" DESCRIPTION="block type TitlePageZone"/>
+    <OtherTag ID="BT2" LABEL="MarginTextZone-ManuscriptAddendum" DESCRIPTION="block type MarginTextZone-ManuscriptAddendum"/><OtherTag ID="BT3" LABEL="StampZone" DESCRIPTION="block type StampZone"/><OtherTag ID="BT4" LABEL="MainZone-P" DESCRIPTION="block type MainZone-P"/><OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="2572" HEIGHT="4442" PHYSICAL_IMG_NR="1" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2572" HEIGHT="4442">
+        <TextBlock HPOS="1439" VPOS="1145" WIDTH="501" HEIGHT="175" ID="eSc_textblock_85722454" TAGREFS="BT3">
+          <TextLine ID="eSc_line_2b0e7055" TAGREFS="LT1" BASELINE="1441 1206 1940 1214" HPOS="1439" VPOS="1145" WIDTH="501" HEIGHT="120">
+            <Shape><Polygon POINTS="1935 1199 1910 1145 1772 1145 1762 1145 1737 1145 1713 1145 1688 1145 1663 1145 1638 1145 1614 1145 1589 1145 1564 1145 1540 1145 1515 1145 1490 1145 1466 1145 1441 1145 1441 1206 1439 1253 1584 1221 1621 1236 1624 1236 1626 1236 1764 1226 1861 1263 1863 1263 1866 1265 1937 1265 1940 1214 1940 1147 1935 1145 1935 1199"/></Shape>
+            <String CONTENT="THE NEWBERRY" HPOS="1439" VPOS="1145" WIDTH="501" HEIGHT="120"/>
+          </TextLine>
+          <TextLine ID="eSc_line_2d108e12" TAGREFS="LT1" BASELINE="1540 1283 1831 1273" HPOS="1540" VPOS="1211" WIDTH="291" HEIGHT="109">
+            <Shape><Polygon POINTS="1784 1214 1759 1211 1735 1211 1710 1211 1685 1211 1661 1211 1636 1211 1629 1211 1555 1221 1540 1258 1540 1283 1540 1302 1646 1317 1648 1317 1651 1317 1693 1302 1752 1320 1754 1320 1757 1320 1759 1320 1831 1298 1831 1273 1826 1216 1796 1214 1784 1214"/></Shape>
+            <String CONTENT="LIBRARY" HPOS="1540" VPOS="1211" WIDTH="291" HEIGHT="109"/>
+          </TextLine>
+        </TextBlock>
+      <TextBlock ID="eschato_bloc_4b0d086a" TAGREFS="BT2" HPOS="730" VPOS="674" WIDTH="463" HEIGHT="880"><TextLine ID="eSc_line_r0040_0" BASELINE="849 782 1145 782" HPOS="849" VPOS="674" WIDTH="296" HEIGHT="144" TAGREFS="LT1"><Shape><Polygon POINTS="849 674 1145 674 1145 818 849 818"/></Shape><String CONTENT="Case" HPOS="849" VPOS="674" WIDTH="296" HEIGHT="144"/></TextLine><TextLine ID="eSc_line_r0040_1" BASELINE="887 969 995 969" HPOS="887" VPOS="869" WIDTH="108" HEIGHT="134" TAGREFS="LT1"><Shape><Polygon POINTS="887 869 995 869 995 1003 887 1003"/></Shape><String CONTENT="F" HPOS="887" VPOS="869" WIDTH="108" HEIGHT="134"/></TextLine><TextLine ID="eSc_line_r0040_2" BASELINE="828 1131 1013 1131" HPOS="828" VPOS="1039" WIDTH="185" HEIGHT="123" TAGREFS="LT1"><Shape><Polygon POINTS="828 1039 1013 1039 1013 1162 828 1162"/></Shape><String CONTENT="39" HPOS="828" VPOS="1039" WIDTH="185" HEIGHT="123"/></TextLine><TextLine ID="eSc_line_b4b3d709" TAGREFS="LT1" BASELINE="756 1292 1111 1292" HPOS="756" VPOS="1193" WIDTH="355" HEIGHT="129">
+            <Shape><Polygon POINTS="756 1193 1111 1193 1111 1322 756 1322"/></Shape>
+            <String CONTENT=".326" HPOS="756" VPOS="1193" WIDTH="355" HEIGHT="129"/>
+          </TextLine>
+          <TextLine ID="eSc_line_32c756f1" TAGREFS="LT1" BASELINE="730 1524 1193 1524" HPOS="730" VPOS="1415" WIDTH="463" HEIGHT="139">
+            <Shape><Polygon POINTS="730 1415 1193 1415 1193 1554 730 1554"/></Shape>
+            <String CONTENT="1589cr" HPOS="730" VPOS="1415" WIDTH="463" HEIGHT="139"/>
+          </TextLine>
+          </TextBlock></PrintSpace>
+    </Page>
+  </Layout>
+</alto>
